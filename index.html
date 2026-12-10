@@ -1,0 +1,1728 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Home Solar Panels, Battery Storage &amp; Monitoring | Solaris</title>
+<meta name="description" content="Make your own power and see exactly where it goes. Solaris brings home solar panels, battery storage and live energy monitoring together in one simple app." />
+<meta name="robots" content="index, follow, max-image-preview:large" />
+<meta name="theme-color" content="#f2f2ea" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Solaris" />
+<meta property="og:title" content="Home Solar Panels, Battery Storage &amp; Monitoring | Solaris" />
+<meta property="og:description" content="Make your own power and see exactly where it goes. Solaris brings home solar panels, battery storage and live energy monitoring together in one simple app." />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Home Solar Panels, Battery Storage &amp; Monitoring | Solaris" />
+<meta name="twitter:description" content="Make your own power and see exactly where it goes. Solaris brings home solar panels, battery storage and live energy monitoring together in one simple app." />
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@graph": [
+  {
+   "@type": "Organization",
+   "name": "Solaris",
+   "description": "Make your own power and see exactly where it goes. Solaris brings home solar panels, battery storage and live energy monitoring together in one simple app."
+  },
+  {
+   "@type": "Service",
+   "name": "Home solar and battery storage",
+   "serviceType": "Residential solar panels, battery storage and energy monitoring",
+   "provider": {
+    "@type": "Organization",
+    "name": "Solaris"
+   },
+   "description": "Make your own power and see exactly where it goes. Solaris brings home solar panels, battery storage and live energy monitoring together in one simple app."
+  }
+ ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link rel="preconnect" href="https://images.unsplash.com" />
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<script>if(!matchMedia('(prefers-reduced-motion: reduce)').matches)document.documentElement.classList.add('anim')</script>
+<style>
+  :root{
+    --bg:#f2f2ea;
+    --hero:#f2f3ed;
+    --card:#f8f4e8;
+    --paper:#fbfaf5;
+    --ink:#111111;
+    --ink-2:#3b3b38;
+    --muted:#77766f;
+    --line:rgba(17,17,17,.1);
+    --orange:#f0620d;
+    --orange-2:#ff7425;
+    --orange-soft:#f8dfcf;
+    --peach:#efe0d5;
+    --green:#22a45d;
+    --head:'Inter Tight', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --body:'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+    --ease:cubic-bezier(.2,.7,.1,1);
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth;scroll-padding-top:90px;-webkit-tap-highlight-color:transparent}
+  html.lenis,html.lenis body{height:auto}
+  .lenis.lenis-smooth{scroll-behavior:auto!important}
+  .lenis.lenis-smooth [data-lenis-prevent]{overscroll-behavior:contain}
+  .lenis.lenis-stopped{overflow:hidden}
+  body{background:var(--bg);color:var(--ink);font-family:var(--body);font-style:normal;line-height:1.5;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+  em,i,cite,address{font-style:normal}
+  a{color:inherit;text-decoration:none}
+  img{display:block;max-width:100%;image-rendering:auto}
+  button,input,select,textarea{font:inherit;color:inherit}
+  .wrap{width:min(1160px,90vw);margin:0 auto}
+  h1,h2,h3,h4,h5{font-family:var(--head);font-weight:500;letter-spacing:-.03em;line-height:1.1;color:var(--ink)}
+  h2{font-size:clamp(2rem,3.3vw,3rem)}
+  .eyebrow{display:block;color:var(--orange);font-size:1rem;margin-bottom:1rem;letter-spacing:-.01em}
+  .btn{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;padding:.9rem 1.55rem;border-radius:100px;font-family:var(--body);font-size:1rem;font-weight:500;cursor:pointer;border:0;white-space:nowrap;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .3s}
+  .btn-o{background:var(--orange);color:#fff;box-shadow:0 16px 32px -10px rgba(240,98,13,.55)}
+  .btn-o:hover{transform:translateY(-2px);background:var(--orange-2)}
+  .btn-w{background:#fff;color:var(--ink)}
+  .btn-w:hover{transform:translateY(-2px);box-shadow:0 12px 26px -14px rgba(0,0,0,.25)}
+  .ico{width:18px;height:18px;flex-shrink:0;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+  .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+  :focus-visible{outline:2px solid var(--orange);outline-offset:3px}
+
+  /* NAV */
+  .nav{position:fixed;top:0;left:0;right:0;z-index:70}
+  .nav-bar{position:relative;height:76px;display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:0 clamp(1.25rem,3.4vw,4rem);color:var(--ink);background:linear-gradient(180deg,rgba(255,255,255,.66),rgba(255,255,255,.56));backdrop-filter:blur(22px) saturate(1.8);-webkit-backdrop-filter:blur(22px) saturate(1.8);border-bottom:1px solid rgba(255,255,255,.6);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 14px 34px -22px rgba(30,26,14,.35);transition:height .7s cubic-bezier(.22,1,.36,1)}
+  .nav.scrolled .nav-bar{height:64px}
+  .logo{display:flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:500;font-size:1.15rem;letter-spacing:-.02em}
+  .logo svg{width:30px;height:24px}
+  .links{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);display:flex}
+  .links a{position:relative;z-index:1;font-size:.94rem;color:#1d1c18;padding:.6rem 1.15rem;border-radius:100px;transition:color .35s}
+  .links a:hover,.links a.lit{color:#fff}
+  .links a:focus-visible,.nav .btn:focus-visible,.nav .logo:focus-visible{outline:2px solid var(--orange-2);outline-offset:2px}
+  .nav-pill{position:absolute;left:0;top:0;bottom:0;width:0;border-radius:100px;background:var(--orange);opacity:0;transition:transform .6s cubic-bezier(.34,1.35,.5,1),width .6s cubic-bezier(.34,1.35,.5,1),opacity .3s}
+  .nav-r{display:flex;align-items:center;gap:.5rem}
+  .nav-r .btn{position:relative;overflow:hidden;height:46px;padding:0 1.5rem;font-size:.94rem;box-shadow:none;background:#151412;color:#fff;transition:height .9s cubic-bezier(.22,1,.36,1),color .35s}
+  .nav.scrolled .nav-r .btn{height:42px}
+  .nav-r .btn::before{content:"";position:absolute;inset:0;border-radius:inherit;background:var(--orange);transform:translateY(102%);transition:transform .5s cubic-bezier(.22,1,.36,1)}
+  .nav-r .btn:hover{transform:none;background:#151412;color:#fff}
+  .nav-r .btn:hover::before{transform:none}
+  .roll{position:relative;display:block;height:1.4em;line-height:1.4;overflow:hidden}
+  .roll span{display:block;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+  .btn:hover .roll span{transform:translateY(-100%)}
+  .burger{display:none;position:relative;width:48px;height:48px;border:0;border-radius:50%;background:rgba(255,255,255,.55);cursor:pointer}
+  .burger i{position:absolute;left:15px;right:15px;height:2px;border-radius:2px;background:#151412;transition:transform .5s cubic-bezier(.22,1,.36,1)}
+  .burger i:nth-child(1){top:19px}.burger i:nth-child(2){top:27px}
+  .burger[aria-expanded=true] i:nth-child(1){transform:translateY(4px) rotate(45deg)}
+  .burger[aria-expanded=true] i:nth-child(2){transform:translateY(-4px) rotate(-45deg)}
+  .mm{position:fixed;inset:0;z-index:60;background:var(--hero);color:var(--ink);display:flex;flex-direction:column;justify-content:center;gap:.4rem;padding:6rem 1.75rem 2.5rem;font-family:var(--head);font-weight:500;letter-spacing:-.03em;font-size:clamp(2.2rem,10vw,3.2rem);line-height:1.2;visibility:hidden;clip-path:circle(0 at calc(100% - 44px) 38px);transition:clip-path .75s cubic-bezier(.76,0,.24,1),visibility 0s .75s}
+  .mm.open{visibility:visible;clip-path:circle(150% at calc(100% - 44px) 38px);transition:clip-path .9s cubic-bezier(.76,0,.24,1),visibility 0s}
+  .mm a,.mm .btn{opacity:0;transform:translateY(40px);transition:opacity .3s,transform .3s,color .25s}
+  .mm a.on{color:var(--orange)}
+  .mm .btn{align-self:flex-start;margin-top:1.4rem;padding:1rem 1.8rem;font-size:1.05rem;letter-spacing:0}
+  .mm.open a,.mm.open .btn{opacity:1;transform:none;transition:opacity .6s ease calc(.25s + var(--i)*.07s),transform .8s cubic-bezier(.22,1,.36,1) calc(.25s + var(--i)*.07s),color .25s}
+
+  /* HERO */
+  .hero{position:relative;background:var(--hero);text-align:center;padding-top:140px;overflow:hidden}
+  .hero h1{font-size:clamp(2.3rem,4.4vw,4rem);max-width:860px;margin:1.1rem auto}
+  .hero .sub{color:var(--ink-2);font-size:clamp(.95rem,1.15vw,1.05rem);max-width:44ch;margin:0 auto 2rem}
+  .hero-ctas{display:flex;gap:.6rem;justify-content:center;flex-wrap:wrap}
+  .hero-media{position:relative;width:min(1020px,94vw);margin:2rem auto 0;aspect-ratio:642/406}
+  .hero-media img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 90%,transparent 100%);-webkit-mask-composite:source-in;mask-image:linear-gradient(90deg,transparent 0,#000 7%,#000 93%,transparent 100%),linear-gradient(180deg,transparent 0,#000 12%,#000 90%,transparent 100%);mask-composite:intersect;transform:scale(1.04);transition:transform 2.2s var(--ease)}
+  .hero-media.in img{transform:none}
+  .live-dot{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 0 0 rgba(34,164,93,.5);animation:ping 1.8s infinite;display:inline-block;margin-right:.35rem}
+  @keyframes ping{to{box-shadow:0 0 0 8px rgba(34,164,93,0)}}
+
+  /* FEATURES */
+  .features{padding:7rem 0 6rem;text-align:center}
+  .features h2{max-width:17ch;margin:0 auto 3.6rem}
+  .f-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.1rem;align-items:start;text-align:left}
+  .f-card{position:relative;display:block;text-align:left;border:0;padding:0;width:100%;border-radius:22px;overflow:hidden;background:#2f2f2e;color:#fff;cursor:pointer;transition:transform .6s var(--ease),box-shadow .6s var(--ease);aspect-ratio:240/345}
+  .f-card:nth-child(2){margin-top:36px}
+  .f-card:nth-child(3){margin-top:72px}
+  .f-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+  .f-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,20,20,0) 38%,rgba(20,20,20,.86) 88%)}
+  .f-card .txt{position:absolute;left:0;right:0;bottom:0;z-index:2;padding:1.3rem 1.2rem}
+  .f-card h3{color:#fff;font-size:1.15rem;letter-spacing:-.02em;margin-bottom:.5rem}
+  .f-card p{color:rgba(255,255,255,.8);font-size:.86rem;line-height:1.45}
+  .f-card:hover{transform:translateY(-6px);box-shadow:0 26px 40px -24px rgba(0,0,0,.45)}
+  .f-card:hover img{transform:scale(1.06)}
+
+  /* WHY */
+  .why{padding:6rem 0}
+  .why-grid{display:grid;grid-template-columns:.75fr 1fr;gap:3.5rem;align-items:center}
+  .why h2{max-width:16ch;margin-bottom:4.5rem}
+  .tabs{position:relative}
+  .tabs::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:#d5d4cb}
+  .tab{display:grid;grid-template-columns:38px 1fr;align-items:start;width:100%;text-align:left;background:none;border:0;padding:.85rem 0;cursor:pointer;position:relative}
+  .tab .dot{width:6px;height:6px;border-radius:50%;background:#c8c7be;margin:.55rem 0 0 20px;transition:background .3s}
+  .tab b{display:block;font-family:var(--head);font-weight:500;font-size:1.08rem;letter-spacing:-.02em;color:#3a3a37;transition:color .3s}
+  .tab span{font-size:.86rem;color:var(--muted)}
+  .tab .prog{position:absolute;left:0;top:0;width:2px;height:0;background:var(--orange)}
+  .tab.on .dot{background:var(--orange)}
+  .tab.on b{color:var(--ink)}
+  .tab.on .prog{animation:prog 6s linear forwards}
+  .tabs.paused .tab.on .prog{animation-play-state:paused}
+  @keyframes prog{to{height:100%}}
+  .why-card{position:relative;border-radius:30px;overflow:hidden;aspect-ratio:580/567;background:#5c6b7d;color:#fff;box-shadow:0 30px 60px -40px rgba(0,0,0,.4)}
+  .why-card img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:opacity .6s var(--ease)}
+  .why-card::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.05) 0%,rgba(0,0,0,0) 40%,rgba(28,28,28,.78) 100%);pointer-events:none}
+  .callout{position:absolute;z-index:2;top:1.3rem;left:1.3rem;width:min(240px,70%);padding:1rem 1.1rem;border-radius:18px;background:rgba(255,255,255,.18);backdrop-filter:blur(16px);-webkit-backdrop-filter:blur(16px);border:1px solid rgba(255,255,255,.28);transition:opacity .4s}
+  .callout b{display:flex;align-items:center;gap:.5rem;font-family:var(--head);font-weight:500;font-size:1.02rem;margin-bottom:.35rem}
+  .callout b .ico{color:#ffb27d;width:20px;height:20px}
+  .callout p{font-size:.82rem;color:rgba(255,255,255,.9);line-height:1.4}
+  .why-stats{position:absolute;z-index:2;left:0;right:0;bottom:0;display:grid;grid-template-columns:repeat(3,1fr);padding:1.6rem 1.8rem}
+  .why-stats b{display:block;font-family:var(--head);font-weight:400;font-size:clamp(1.7rem,2.8vw,2.4rem);letter-spacing:-.03em;line-height:1.1}
+  .why-stats span{font-size:.88rem;color:rgba(255,255,255,.82)}
+
+  /* PLATFORM: hands holding a foldable, live dashboard on its screen */
+  .platform{padding:2rem 0 0}
+  .plat-box{border-radius:44px 44px 0 0;border:2px solid #fff;border-bottom:0;background:linear-gradient(180deg,#f6f5ee 0%,#fdfcf7 30%,#fbfaf3 100%);padding:5.5rem 0 0;text-align:center;overflow:hidden;position:relative}
+  .plat-box h2{margin:0 auto 1rem}
+  .plat-box .lead{color:var(--ink-2);max-width:46ch;margin:0 auto 1.6rem;font-size:.98rem}
+  .device-wrap{position:relative;width:min(1120px,98vw);margin:0 auto;aspect-ratio:727/496;text-align:left}
+  .device-wrap .hands{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;
+    -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%),linear-gradient(180deg,transparent 0,#000 1.2%,#000 82%,transparent 100%);-webkit-mask-composite:source-in;
+    mask-image:linear-gradient(90deg,transparent 0,#000 11%,#000 89%,transparent 100%),linear-gradient(180deg,transparent 0,#000 1.2%,#000 82%,transparent 100%);mask-composite:intersect}
+  .slot{position:absolute;left:19.395%;top:3.427%;width:61.9%;height:71.77%;
+    -webkit-mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 450 356' preserveAspectRatio='none'><path d='M11 0L226 14L439 0Q450 0 450 11L450 345Q450 356 439 356L226 343L11 356Q0 356 0 345L0 11Q0 0 11 0Z'/></svg>") 0 0/100% 100% no-repeat;
+    mask:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 450 356' preserveAspectRatio='none'><path d='M11 0L226 14L439 0Q450 0 450 11L450 345Q450 356 439 356L226 343L11 356Q0 356 0 345L0 11Q0 0 11 0Z'/></svg>") 0 0/100% 100% no-repeat}
+  .scr{position:absolute;left:0;top:0;width:900px;height:712px;zoom:var(--k,.75);background:linear-gradient(115deg,#edf2f1 0%,#f3f4f1 45%,#f8f2ea 100%);font-size:11px;line-height:1.35;color:var(--ink);overflow:hidden}
+  .scr::after{content:"";position:absolute;inset:0;z-index:40;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.04) 0,rgba(0,0,0,0) 22%,rgba(0,0,0,0) 46%,rgba(0,0,0,.07) 50%,rgba(255,255,255,.25) 50.6%,rgba(0,0,0,0) 54%,rgba(0,0,0,0) 78%,rgba(0,0,0,.04) 100%)}
+  .scr > *{position:absolute}
+  .scr .ico{width:14px;height:14px}
+  .s-logo{left:18px;top:32px;display:flex;align-items:center;gap:6px;font-family:var(--head);font-weight:500;font-size:15px;letter-spacing:-.02em}
+  .s-logo svg{width:24px;height:20px}
+  .s-tabs{left:47%;top:30px;transform:translateX(-50%);display:flex;gap:2px;background:rgba(255,255,255,.88);padding:4px;border-radius:100px;box-shadow:0 6px 16px -12px rgba(0,0,0,.25)}
+  .s-tabs button{border:0;background:none;padding:7px 12px;border-radius:100px;font-size:11.5px;color:var(--ink-2);cursor:pointer;transition:background .25s,color .25s}
+  .s-tabs button:hover{background:#f3f1ec}
+  .s-tabs button.on{background:var(--orange);color:#fff}
+  .s-tools{right:24px;top:32px;display:flex;align-items:center;gap:7px}
+  .s-search{display:flex;align-items:center;gap:6px;background:rgba(255,255,255,.92);border-radius:100px;padding:6px 10px;width:112px;color:var(--muted)}
+  .s-search input{border:0;outline:0;background:none;width:100%;font-size:10px}
+  .s-ib{width:28px;height:28px;border-radius:50%;background:rgba(255,255,255,.92);border:0;display:grid;place-items:center;cursor:pointer;position:relative;color:var(--ink-2)}
+  .s-ib .ico{width:13px;height:13px}
+  .s-ib .badge{position:absolute;top:5px;right:6px;width:6px;height:6px;border-radius:50%;background:var(--orange);border:1.5px solid #fff}
+  .s-me{width:28px;height:28px;border-radius:50%;object-fit:cover}
+  .s-title{left:18px;top:86px;z-index:3;max-width:330px}
+  .s-title h4{font-size:25px;letter-spacing:-.035em}
+  .s-title p{max-width:215px;font-size:11px;color:var(--muted);margin-top:5px}
+  .s-side{left:18px;top:170px;z-index:3;display:grid;gap:10px}
+  .s-side button{width:30px;height:30px;border-radius:50%;border:0;background:transparent;color:#a3a097;cursor:pointer;display:grid;place-items:center;transition:all .25s}
+  .s-side button:hover{color:var(--ink)}
+  .s-side button.on{background:#fff;color:var(--orange);box-shadow:0 6px 14px -8px rgba(0,0,0,.3)}
+  .view{display:none}
+  .view.on{display:block;animation:vin .45s var(--ease)}
+  @keyframes vin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
+  .s-scene{left:108px;top:74px;width:612px;height:430px}
+  .s-scene img{width:100%;height:100%;object-fit:cover;-webkit-mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 66%,transparent 100%);mask-image:radial-gradient(ellipse 50% 50% at 50% 50%,#000 66%,transparent 100%)}
+  .s-scene .tag{position:absolute;left:46%;bottom:58px;transform:translateX(-50%);background:rgba(255,255,255,.92);padding:5px 10px;border-radius:100px;font-size:10px;display:flex;align-items:center;white-space:nowrap;box-shadow:0 6px 14px -8px rgba(0,0,0,.3)}
+  .s-view{left:262px;top:150px;width:440px;height:334px;background:rgba(255,255,255,.92);border-radius:18px;padding:16px;box-shadow:0 18px 30px -24px rgba(0,0,0,.35)}
+  .s-view h5{font-family:var(--body);font-size:11px;font-weight:500;color:var(--ink-2);margin-bottom:8px;display:flex;justify-content:space-between;align-items:center}
+  .legend{display:flex;gap:10px;font-size:9.5px;color:var(--muted)}
+  .legend i{display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:4px;vertical-align:-1px}
+  .chart{width:100%;height:270px;display:block}
+  .chart text{font-size:10px;fill:#9a978f;font-family:var(--body)}
+  .panels-grid{display:grid;grid-template-columns:repeat(6,1fr);gap:6px}
+  .pv{border:0;height:52px;border-radius:6px;background:linear-gradient(160deg,#2f4a85,#1a2b55);position:relative;cursor:pointer;transition:transform .2s}
+  .pv:hover{transform:scale(1.06)}
+  .pv::after{content:attr(data-v);position:absolute;inset:auto 0 4px;text-align:center;font-size:9px;color:rgba(255,255,255,.85)}
+  .pv.warn{background:linear-gradient(160deg,#c7651f,#8b3a0c)}
+  .pv-info{margin-top:12px;font-size:11px;color:var(--ink-2)}
+  .batt-big{display:grid;grid-template-columns:auto 1fr;gap:20px;align-items:center;padding:14px 6px}
+  .ring{border-radius:50%;display:grid;place-items:center;position:relative;background:conic-gradient(var(--orange) calc(var(--v,0)*1%),#f1ece6 0)}
+  .ring::before{content:"";position:absolute;border-radius:50%;background:#fff}
+  .ring > div{position:relative;text-align:center;line-height:1.1}
+  .ring small{display:block;font-size:9px;color:var(--muted);margin-top:2px}
+  .ring-lg{width:160px;height:160px}
+  .ring-lg::before{inset:13px}
+  .ring-lg b{font-family:var(--head);font-size:32px;font-weight:500}
+  .ring-sm{width:96px;height:96px}
+  .ring-sm::before{inset:6px}
+  .ring-sm b{font-family:var(--head);font-size:19px;font-weight:500;letter-spacing:-.03em}
+  .stat-list{display:grid;gap:7px}
+  .stat-list div{display:flex;justify-content:space-between;background:#f8f6f1;border-radius:10px;padding:8px 11px;font-size:11px;color:var(--muted)}
+  .stat-list b{color:var(--ink);font-weight:500}
+  .rep{list-style:none}
+  .rep li{display:flex;justify-content:space-between;align-items:center;padding:11px 2px;border-bottom:1px solid var(--line);font-size:11px}
+  .rep li span{color:var(--muted);font-size:10px;display:block}
+  .rep button{border:0;background:var(--orange-soft);color:var(--orange);border-radius:100px;padding:6px 12px;font-size:10px;cursor:pointer}
+  .rep button:hover{background:var(--orange);color:#fff}
+  .card{background:rgba(255,255,255,.88);border-radius:16px;padding:12px;box-shadow:0 14px 26px -22px rgba(0,0,0,.35);z-index:2}
+  .card h6{font-family:var(--body);font-size:11px;font-weight:500;color:var(--ink-2);display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
+  .card h6 .ico{width:12px;height:12px;color:var(--muted)}
+  .c-cond{left:688px;top:86px;width:198px}
+  .wx{display:grid;grid-template-columns:54px 1fr;gap:6px;align-items:start}.wx li,.sun-row b,.fc .row div{white-space:nowrap}
+  .wx .t{display:flex;flex-direction:column}
+  .wx .t .ico{width:22px;height:22px;color:var(--orange);margin-bottom:3px}
+  .wx .t b{font-family:var(--head);font-size:21px;font-weight:500;letter-spacing:-.04em;line-height:1}
+  .wx .t small{font-size:9px;color:var(--muted)}
+  .wx ul{list-style:none;font-size:9.3px;color:var(--muted);display:grid;gap:3px}
+  .wx ul b{color:var(--ink);font-weight:500;float:right}
+  .sun-row{display:grid;grid-template-columns:1fr 1fr;gap:6px;margin-top:10px;padding-top:9px;border-top:1px solid var(--line);font-size:9px;color:var(--muted)}
+  .sun-row div{display:grid;grid-template-columns:auto 1fr;gap:0 5px;align-items:center}
+  .sun-row .ico{width:12px;height:12px;color:var(--orange);grid-row:span 2}
+  .sun-row b{color:var(--ink);font-weight:500;font-size:10.5px}
+  .fc{margin-top:10px;padding-top:9px;border-top:1px solid var(--line)}
+  .fc > span{font-size:9.5px;color:var(--ink-2)}
+  .fc .row{display:grid;grid-template-columns:repeat(3,1fr);margin-top:6px;font-size:9.5px;color:var(--muted)}
+  .fc .row b{display:block;color:var(--ink);font-weight:500;font-size:12px;margin-top:2px}
+  .fc .row .ico{width:10px;height:10px;color:var(--orange);vertical-align:-1px;margin-right:2px}
+  .s-period{left:18px;top:372px;z-index:3;display:flex;gap:4px;background:rgba(255,255,255,.6);padding:3px;border-radius:100px}
+  .s-period button{border:0;background:transparent;padding:5px 7.5px;border-radius:100px;font-size:10px;color:var(--muted);cursor:pointer;display:flex;align-items:center}
+  .s-period button.on{background:var(--orange-soft);color:var(--orange)}
+  .c-kpi{left:18px;top:406px;width:226px;height:84px;padding:10px}
+  .kpis{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+  .kpi small{white-space:nowrap;font-size:9px;color:var(--muted);display:flex;align-items:center;gap:3px}
+  .kpi small .ico{width:10px;height:10px}
+  .kpi b{display:block;font-family:var(--head);font-size:18px;font-weight:500;letter-spacing:-.03em;margin-top:8px}
+  .kpi b em{font-size:9px;color:var(--muted);margin-left:2px}
+  .bar-mini{height:3px;border-radius:3px;background:#eee8e0;margin-top:6px;overflow:hidden}
+  .bar-mini i{display:block;height:100%;background:var(--orange);width:0;transition:width 1s var(--ease)}
+  .c-pan{left:18px;top:498px;width:226px;height:94px}
+  .c-inv{left:18px;top:598px;width:226px;height:94px}
+  .dev{display:grid;grid-template-columns:66px 1fr;gap:10px;align-items:center}
+  .dev img{width:66px;height:52px;border-radius:8px;object-fit:cover}
+  .meter{display:flex;justify-content:space-between;font-size:9px;color:var(--muted);margin-top:3px}
+  .meter b{color:var(--ink);font-weight:500}
+  .dev .bar-mini{margin:3px 0 5px}
+  .c-eff{left:252px;top:498px;width:316px;height:182px}
+  .c-eff b.big{font-family:var(--head);font-size:22px;font-weight:500;letter-spacing:-.04em}
+  .c-eff .up{color:var(--green);font-size:9.5px;margin-left:4px}
+  .dots{display:grid;grid-template-columns:repeat(24,1fr);gap:3px;margin-top:8px}
+  .dots .c{display:grid;gap:3px}
+  .dots i{width:100%;aspect-ratio:1;border-radius:50%;background:#ece7df;transition:background .4s}
+  .dots i.f{background:var(--orange)}
+  .dots i.h{background:#f9b98d}
+  .x-lbl{display:flex;justify-content:space-between;font-size:8.5px;color:var(--muted);margin-top:6px}
+  .c-bal{left:576px;top:498px;width:308px;height:188px}
+  .bal{display:grid;grid-template-columns:96px 1fr;gap:14px;align-items:center;margin-top:4px}
+  .hbars{display:grid;gap:9px}
+  .hb{font-size:9px;color:var(--muted)}
+  .hb div{display:flex;justify-content:space-between}
+  .hb b{color:var(--ink);font-weight:500}
+  .hb .tr{height:4px;border-radius:4px;background:#f1ece6;margin-top:3px;overflow:hidden}
+  .hb .tr i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),#ffa167);width:0;transition:width 1s var(--ease)}
+  .notes{right:22px;top:68px;z-index:45;width:250px;background:#fff;border-radius:14px;padding:12px;box-shadow:0 30px 50px -20px rgba(0,0,0,.35);display:none}
+  .notes.open{display:block}
+  .notes h6{font-family:var(--head);font-size:13px;font-weight:500;margin-bottom:6px}
+  .notes li{list-style:none;padding:7px 0;border-top:1px solid var(--line);font-size:10.5px;color:var(--ink-2)}
+  .notes li b{display:block;color:var(--ink);font-weight:500}
+
+  .scr .card[data-view]{cursor:pointer;transition:box-shadow .25s,transform .25s}
+  .scr .card[data-view]:hover{transform:translateY(-2px);box-shadow:0 18px 30px -18px rgba(0,0,0,.4)}
+  .scr :focus-visible{outline:2px solid var(--orange);outline-offset:2px}
+  .fc .row button{border:0;background:none;font:inherit;color:inherit;text-align:left;padding:4px 5px;margin-left:-5px;border-radius:8px;cursor:pointer;white-space:nowrap}
+  .fc .row button:hover{background:#f6f2ea}
+  .fc .row button.on{background:var(--orange-soft)}
+  .dots .c{cursor:pointer}
+  .dots .c:hover i{filter:brightness(.9)}
+  .s-scene .tag{border:0;font-family:inherit;color:inherit;cursor:pointer}
+  .f-clip .view.on{animation:none}
+  /* scroll-driven fold */
+  .device-wrap .hands,.slot{opacity:var(--o,1)}
+  .fold{position:absolute;inset:0;pointer-events:none;perspective:3200px;opacity:calc(1 - var(--o,1));z-index:3;filter:drop-shadow(0 28px 30px rgba(30,28,15,.22))}
+  .fold-dev{position:absolute;left:calc(var(--x) - var(--bz));top:calc(var(--y) - var(--bz));width:calc(var(--W) + 2*var(--bz));height:calc(var(--H) + 2*var(--bz));
+    transform-style:preserve-3d;transform:translateX(calc((1 - var(--p,1))*(var(--W) + 2*var(--bz))/4)) translateY(calc((1 - var(--p,1))*var(--H)*.08)) rotateX(calc((1 - var(--p,1))*10deg))}
+  .f-half{position:absolute;top:0;width:50%;height:100%;transform-style:preserve-3d}
+  .f-l{left:0}
+  .f-r{left:50%;transform-origin:0 50%;transform:rotateY(calc((1 - var(--p,1))*-180deg))}
+  .f-face{position:absolute;inset:0;background:linear-gradient(180deg,#2a2b2e,#161719);backface-visibility:hidden;-webkit-backface-visibility:hidden}
+  .f-l .f-face{border-radius:calc(var(--bz)*1.6) 0 0 calc(var(--bz)*1.6);padding:var(--bz) 0 var(--bz) var(--bz)}
+  .f-r .f-face{border-radius:0 calc(var(--bz)*1.6) calc(var(--bz)*1.6) 0;padding:var(--bz) var(--bz) var(--bz) 0}
+  .f-clip{position:relative;width:100%;height:100%;overflow:hidden}
+  .f-l .f-clip{border-radius:calc(var(--bz)*.8) 0 0 calc(var(--bz)*.8)}
+  .f-r .f-clip{border-radius:0 calc(var(--bz)*.8) calc(var(--bz)*.8) 0}
+  .f-clip .scr{pointer-events:none}
+  .f-r .f-clip .scr{left:-450px}
+  .f-shade{position:absolute;inset:0;z-index:50;pointer-events:none;background:linear-gradient(90deg,rgba(0,0,0,.05),rgba(0,0,0,.55));opacity:var(--sh,0)}
+  .f-l .f-shade{background:linear-gradient(90deg,rgba(0,0,0,.15),rgba(0,0,0,.6))}
+  .f-r .f-face::after{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:linear-gradient(90deg,rgba(0,0,0,.45),rgba(255,255,255,.08))}
+  .f-back{position:absolute;inset:0;transform:rotateY(180deg);backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:calc(var(--bz)*1.6) 0 0 calc(var(--bz)*1.6);
+    background:#141517;padding:var(--bz)}
+  .f-cover{position:relative;width:100%;height:100%;border-radius:calc(var(--bz)*.8) 2px 2px calc(var(--bz)*.8);overflow:hidden;color:#fff;
+    background:radial-gradient(120% 70% at 80% 110%,rgba(240,98,13,.85) 0,rgba(240,98,13,.25) 45%,transparent 70%),radial-gradient(90% 60% at 10% 0,#2f3338 0,transparent 70%),#0e0f11;
+    display:flex;flex-direction:column;align-items:center;padding:12% 8% 9%;font-family:var(--head)}
+  .f-cam{position:absolute;top:3.5%;left:50%;width:2.4%;aspect-ratio:1;border-radius:50%;background:#000;box-shadow:0 0 0 2px #222;transform:translateX(-50%)}
+  .f-date{font-size:calc(var(--W)*.024);opacity:.75;letter-spacing:.01em}
+  .f-time{font-size:calc(var(--W)*.13);font-weight:500;letter-spacing:-.04em;line-height:1}
+  .f-stat{margin-top:auto;width:100%;display:flex;justify-content:space-between;align-items:flex-end;font-size:calc(var(--W)*.022)}
+  .f-stat b{display:block;font-size:calc(var(--W)*.05);font-weight:500;letter-spacing:-.03em;line-height:1.05}
+  .f-stat .logo{font-size:calc(var(--W)*.026);gap:.35em}
+  .f-stat .logo svg{width:1.4em;height:1.2em}
+  .f-stat span{opacity:.7}
+  .plat-hint{font-size:.85rem;color:var(--muted);margin:-1.5rem auto 0;position:relative;padding-bottom:3rem}
+
+  /* TESTIMONIAL */
+  .testi{padding:7rem 0 6rem}
+  .t-grid{display:grid;grid-template-columns:200px 1fr;gap:6rem}
+  .round{width:44px;height:44px;border-radius:50%;border:0;background:var(--peach);display:grid;place-items:center;cursor:pointer;transition:background .3s,color .3s}
+  .round:hover{background:var(--orange);color:#fff}
+  .t-left .round{margin:.6rem 0 1rem}
+  .t-photo{width:200px;aspect-ratio:158/156;border-radius:16px;overflow:hidden;background:#e9e3da}
+  .t-photo img{width:100%;height:100%;object-fit:cover;transition:opacity .35s}
+  .t-cap{display:flex;justify-content:space-between;font-size:.86rem;color:var(--ink-2);margin-top:.7rem}
+  .t-quote{display:grid;grid-template-columns:auto 1fr;gap:1.2rem}
+  .t-quote svg.q{width:44px;height:36px;margin-top:.4rem}
+  .t-quote blockquote{font-family:var(--head);font-weight:400;font-size:clamp(1.6rem,3.1vw,2.7rem);line-height:1.22;letter-spacing:-.025em;transition:opacity .35s;min-height:3.7em}
+  .t-meta{display:grid;grid-template-columns:1fr auto;align-items:end;gap:2rem;margin-top:4rem;padding-left:calc(44px + 1.2rem)}
+  .t-name b{display:block;font-family:var(--head);font-weight:500;font-size:1.15rem;letter-spacing:-.02em}
+  .t-name span{color:var(--muted);font-size:.95rem}
+  .fade-out{opacity:0}
+
+  /* ECOSYSTEM / SOLUTIONS */
+  .eco{padding:5rem 0 7rem}
+  .eco-top{display:flex;justify-content:center;text-align:center;margin-bottom:2.4rem}
+  .eco-top p{color:var(--muted);max-width:36ch;font-size:1rem}
+  .sol{position:relative;display:grid;grid-template-columns:repeat(5,1fr);gap:14px;padding:14px;border-radius:32px;background:radial-gradient(60% 90% at 12% 0%,rgba(255,255,255,.9),rgba(255,255,255,0) 60%),radial-gradient(50% 80% at 92% 100%,rgba(246,220,203,.7),rgba(246,220,203,0) 70%),linear-gradient(120deg,#ece9df 0%,#f1efe7 45%,#e9ebe3 100%);border:2px solid #fff;box-shadow:0 40px 70px -60px rgba(60,50,20,.45)}
+  .s-card{position:relative;min-height:300px;border-radius:24px;background:linear-gradient(180deg,#fefdfb 0%,#fbfaf6 100%);box-shadow:0 1px 0 rgba(255,255,255,.9) inset,0 12px 30px -26px rgba(40,35,20,.4);padding:22px;overflow:hidden;text-align:left;color:var(--ink);transition:transform .5s var(--ease),box-shadow .5s var(--ease)}
+  .s-card:hover{transform:translateY(-4px);box-shadow:0 26px 40px -30px rgba(40,35,20,.35)}
+  .s-card h3{font-family:var(--head);font-weight:500;font-size:1rem;letter-spacing:-.01em;margin-bottom:.45rem;position:relative;z-index:2}
+  .s-card > p{font-size:.92rem;line-height:1.6;color:#55544f;max-width:16ch;position:relative;z-index:2}
+  .s-go{width:32px;height:32px;border-radius:50%;border:1.5px solid #2a2a28;background:rgba(255,255,255,.7);display:grid;place-items:center;color:#2a2a28;cursor:pointer;position:relative;z-index:3;transition:background .3s,color .3s,border-color .3s,transform .3s}
+  .s-go .ico{width:15px;height:15px}
+  .s-go:hover{background:var(--orange);border-color:var(--orange);color:#fff;transform:rotate(-45deg)}
+  .s-card > .s-go.tr{position:absolute;top:20px;right:20px}
+  .s-card > .s-go.in{margin-top:1.1rem}
+  .s-img{position:absolute;z-index:1;pointer-events:none}
+  .s-img img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+  .s-card:hover .s-img img{transform:scale(1.06)}
+  .s-img.wide{left:0;right:0;bottom:0;height:58%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 42%);mask-image:linear-gradient(180deg,transparent 0,#000 42%)}
+  .s-img.corner{right:0;bottom:0;width:80%;height:58%;border-top-left-radius:22px;-webkit-mask-image:radial-gradient(ellipse 100% 100% at 100% 100%,#000 55%,transparent 100%);mask-image:radial-gradient(ellipse 100% 100% at 100% 100%,#000 55%,transparent 100%)}
+  .s-dark{background:radial-gradient(120% 70% at 90% 115%,rgba(240,98,13,.55) 0%,rgba(240,98,13,0) 60%),radial-gradient(80% 50% at 0% 0%,rgba(255,255,255,.07),rgba(255,255,255,0) 70%),#141513;color:#fff;display:flex;flex-direction:column;justify-content:space-between}
+  .s-dark .s-badge{width:48px;height:48px;border-radius:50%;background:var(--orange);color:#151614;display:grid;place-items:center;box-shadow:0 0 0 8px rgba(240,98,13,.16),0 10px 24px -6px rgba(240,98,13,.6)}
+  .s-dark .s-badge .ico{width:22px;height:22px;stroke-width:2}
+  .s-dark p.big{font-family:var(--head);font-weight:400;font-size:clamp(1.25rem,1.75vw,1.6rem);line-height:1.3;letter-spacing:-.02em;color:#fff;max-width:none}
+  .s-dark p.big span{color:var(--orange-2)}
+  .s-est{padding:0;display:flex;flex-direction:column;cursor:pointer}
+  .s-est .top{padding:22px 22px 16px}
+  .s-est .top small{display:block;font-size:.9rem;color:#55544f}
+  .s-est .top b{display:block;font-family:var(--head);font-weight:500;font-size:clamp(1.6rem,2.3vw,2.05rem);letter-spacing:-.03em;margin:.4rem 0 .2rem;font-variant-numeric:tabular-nums}
+  .s-est .top span{font-size:.78rem;color:var(--muted)}
+  .split{display:flex;gap:3px;height:6px;margin-top:.9rem}
+  .split i{border-radius:4px}
+  .split .o{background:var(--orange)} .split .g{background:#3fb26f} .split .k{background:#2b2b2b}
+  .s-img.thermo{width:100%;height:66%;-webkit-mask-image:radial-gradient(ellipse 85% 95% at 72% 100%,#000 42%,transparent 88%);mask-image:radial-gradient(ellipse 85% 95% at 72% 100%,#000 42%,transparent 88%)}
+  .s-img.thermo img{object-position:58% 50%}
+  .s-img img{image-rendering:auto;backface-visibility:hidden}
+  .s-est ul{list-style:none;flex:1;display:grid;align-content:center;gap:.85rem;padding:16px 22px 20px;background:#f5f3ee;border-top:1px solid #eceae3}
+  .s-est li{display:flex;align-items:center;gap:.6rem;font-size:.86rem;color:#3b3b38}
+  .s-est li b{margin-left:auto;font-weight:600;font-size:.86rem;font-variant-numeric:tabular-nums}
+  .s-est li i{width:12px;height:12px;border-radius:50%;flex-shrink:0;border:3px solid;background:#fff}
+  .s-est li i.o{border-color:var(--orange)} .s-est li i.g{border-color:#3fb26f} .s-est li i.k{border-color:#2b2b2b}
+
+  /* CTA: orange banner with app phones */
+  .cta{padding:6.5rem 0 5rem}
+  .cta-band{position:relative;border-radius:40px;background:linear-gradient(120deg,#ee5a06 0%,#f36b16 45%,#ff8b3d 100%);color:#fff;min-height:340px;box-shadow:0 40px 70px -50px rgba(240,98,13,.55)}
+  .cta-deco{position:absolute;inset:0;border-radius:inherit;overflow:hidden;pointer-events:none}
+  .cta-deco svg{position:absolute;inset:0;width:100%;height:100%}
+  .cta-deco path{fill:none;stroke:rgba(255,255,255,.22);stroke-width:1.2}
+  .cta-copy{position:relative;z-index:2;max-width:500px;padding:3.6rem 0 3.6rem 4.2rem}
+  .cta h2{color:#fff;font-size:clamp(1.75rem,2.5vw,2.35rem);line-height:1.14;margin-bottom:1rem}
+  .cta .sub{color:rgba(255,255,255,.88);font-size:.95rem;line-height:1.6;max-width:40ch;margin-bottom:1.8rem}
+  .badges{display:flex;gap:.8rem;flex-wrap:wrap}
+  .badge-btn{display:inline-flex;align-items:center;gap:.65rem;padding:.6rem 1.15rem .6rem .9rem;border-radius:12px;background:#141414;color:#fff;border:1px solid rgba(255,255,255,.18);cursor:pointer;font-family:var(--body);text-align:left;transition:transform .4s var(--ease),box-shadow .4s var(--ease),background .3s}
+  .badge-btn:hover{transform:translateY(-2px);background:#000;box-shadow:0 16px 30px -14px rgba(0,0,0,.6)}
+  .badge-btn .ico{width:24px;height:24px;color:var(--orange-2);stroke-width:1.8}
+  .badge-btn small{display:block;font-size:.66rem;letter-spacing:.02em;color:rgba(255,255,255,.75);line-height:1.1}
+  .badge-btn b{display:block;font-family:var(--head);font-weight:500;font-size:1.06rem;letter-spacing:-.01em;line-height:1.2}
+
+  .phones{position:absolute;z-index:3;right:6rem;bottom:0;top:-96px;width:260px;clip-path:inset(-300px -300px 0 -300px);pointer-events:none}
+  .phone{position:absolute;zoom:.86;width:248px;height:calc(100% + 140px);padding:6px;border-radius:46px;background:linear-gradient(145deg,#5b5a58 0%,#2b2b2a 22%,#1a1a19 50%,#3a3938 78%,#1c1c1b 100%);box-shadow:0 50px 80px -30px rgba(70,25,0,.6),0 18px 30px -18px rgba(0,0,0,.5),inset 0 0 0 1.5px rgba(255,255,255,.14);pointer-events:auto}
+  .phone::before,.phone::after{content:"";position:absolute;width:3px;border-radius:2px;background:linear-gradient(90deg,#1a1a19,#4a4948)}
+  .phone::before{left:-3px;top:120px;height:46px;box-shadow:0 60px 0 #2a2a29}
+  .phone::after{right:-3px;top:150px;height:70px}
+  .scr2{position:relative;height:100%;border-radius:40px;overflow:hidden;font-size:11px}
+  .scr2::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(115deg,rgba(255,255,255,.18) 0%,rgba(255,255,255,0) 28%);mix-blend-mode:soft-light}
+  .island{position:absolute;top:10px;left:50%;width:78px;height:22px;border-radius:14px;background:#050505;transform:translateX(-50%);z-index:4}
+  .sbar{display:flex;justify-content:space-between;align-items:center;padding:13px 20px 0 24px;font-weight:600;font-size:11px;height:34px}
+  .sbar svg{height:10px;width:auto;margin-left:4px}
+  .ph-l{right:10px;top:6px;transform:rotate(4deg);transform-origin:50% 20%}
+  .ph-d{left:24px;top:30px;z-index:2}
+  /* light phone */
+  .ph-l .scr2{background:#fbfaf7;color:var(--ink)}
+  .pl-head{display:flex;align-items:center;justify-content:space-between;padding:16px 16px 12px}
+  .pl-head small{display:block;color:var(--muted);font-size:10px}
+  .pl-head b{font-family:var(--head);font-weight:500;font-size:16px;letter-spacing:-.02em}
+  .pl-head img{width:36px;height:36px;border-radius:50%;object-fit:cover;box-shadow:0 0 0 2px #fff,0 0 0 3.5px var(--orange-soft)}
+  .pl-card{margin:0 12px;padding:14px 14px 10px;border-radius:22px;background:#fff;box-shadow:0 14px 28px -22px rgba(0,0,0,.4)}
+  .pl-card .t{display:flex;justify-content:space-between;align-items:center;font-size:10px;color:var(--muted)}
+  .pl-card .t i{font-style:normal;background:#e7f6ed;color:var(--green);padding:3px 7px;border-radius:100px;font-size:9px;font-weight:600}
+  .pl-card strong{display:block;font-family:var(--head);font-weight:500;font-size:30px;letter-spacing:-.04em;margin:4px 0 2px;line-height:1}
+  .pl-card strong em{font-size:12px;color:var(--muted);margin-left:3px;letter-spacing:0}
+  .pl-card svg{display:block;width:100%;height:84px;margin-top:6px;overflow:visible}
+  .pl-card .x{display:flex;justify-content:space-between;font-size:8.5px;color:#a8a49b;margin-top:2px}
+  .pl-tiles{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:10px 12px 0}
+  .pl-tiles div{padding:11px;border-radius:18px;background:#fff;box-shadow:0 10px 22px -20px rgba(0,0,0,.4)}
+  .pl-tiles span{display:grid;place-items:center;width:24px;height:24px;border-radius:8px;background:var(--orange-soft);color:var(--orange);margin-bottom:8px}
+  .pl-tiles span.g{background:#e7f6ed;color:var(--green)}
+  .pl-tiles span .ico{width:13px;height:13px}
+  .pl-tiles small{display:block;font-size:9px;color:var(--muted)}
+  .pl-tiles b{font-family:var(--head);font-weight:500;font-size:16px;letter-spacing:-.02em}
+  .pl-batt{margin:10px 12px 0;padding:12px;border-radius:18px;background:#141413;color:#fff;display:flex;align-items:center;gap:10px}
+  .pl-batt .ico{width:18px;height:18px;color:var(--orange-2)}
+  .pl-batt div{flex:1}
+  .pl-batt small{display:flex;justify-content:space-between;font-size:9.5px;color:rgba(255,255,255,.7)}
+  .pl-batt small b{color:#fff;font-weight:600}
+  .pl-batt .tr{height:5px;border-radius:5px;background:rgba(255,255,255,.14);margin-top:6px;overflow:hidden}
+  .pl-batt .tr i{display:block;width:82%;height:100%;border-radius:5px;background:linear-gradient(90deg,var(--orange),#ffb27d)}
+  /* dark phone */
+  .ph-d .scr2{background:radial-gradient(120% 60% at 50% 0%,#2a1a10 0%,#11110f 55%),#11110f;color:#fff}
+  .ph-d .sbar{color:#fff}
+  .pd-top{display:flex;justify-content:space-between;align-items:center;padding:16px 16px 4px}
+  .pd-top b{font-family:var(--head);font-weight:500;font-size:15px;letter-spacing:-.02em}
+  .pd-top span{display:flex;align-items:center;font-size:9.5px;padding:4px 9px;border-radius:100px;background:rgba(34,164,93,.16);color:#5fd394}
+  .pd-flow{display:block;width:100%;height:auto;margin-top:2px}
+  .pd-flow .ln{fill:none;stroke:rgba(255,255,255,.12);stroke-width:1.4}
+  .pd-flow .fl{fill:none;stroke:var(--orange-2);stroke-width:1.8;stroke-linecap:round;stroke-dasharray:2 9;animation:flowdash 1.4s linear infinite}
+  .pd-flow .fl.g{stroke:#5fd394}
+  @keyframes flowdash{to{stroke-dashoffset:-22}}
+  .pd-flow .nd{fill:#1d1c1a;stroke:rgba(255,255,255,.1)}
+  .pd-flow .lb{font:500 7.5px var(--body);fill:rgba(255,255,255,.6);text-anchor:middle}
+  .pd-flow .vl{font:600 8.5px var(--body);fill:#fff;text-anchor:middle}
+  .pd-big{margin:4px 14px 0;padding:14px;border-radius:20px;background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.08)}
+  .pd-big small{font-size:9.5px;color:rgba(255,255,255,.6)}
+  .pd-big strong{display:block;font-family:var(--head);font-weight:400;font-size:30px;letter-spacing:-.04em;line-height:1.1;margin-top:2px}
+  .pd-big .bars{display:flex;align-items:flex-end;gap:3px;height:30px;margin-top:10px}
+  .pd-big .bars i{flex:1;border-radius:2px;background:rgba(255,255,255,.14)}
+  .pd-big .bars i.on{background:linear-gradient(180deg,#ffb27d,var(--orange))}
+
+  /* FOOTER */
+  a,a:hover,a:focus{text-decoration:none}
+  .ft{padding:0}
+  .ft-card{position:relative;isolation:isolate;overflow:hidden;background:#151412;color:#f7f3ea;border-radius:40px 40px 0 0;padding:4.5rem clamp(1.6rem,5vw,5rem)}
+  .ft-card::before{content:"";position:absolute;inset:0;z-index:-1;background:repeating-linear-gradient(90deg,rgba(255,255,255,.075) 0 1px,transparent 1px 64px),repeating-linear-gradient(0deg,rgba(255,255,255,.075) 0 1px,transparent 1px 64px);-webkit-mask:radial-gradient(70% 120% at 100% 100%,#000 0,transparent 75%);mask:radial-gradient(70% 120% at 100% 100%,#000 0,transparent 75%)}
+  .ft-grid{display:grid;max-width:1160px;margin:0 auto;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:4rem 6rem;align-items:end}
+  .ft .logo{font-size:1.35rem;color:#f7f3ea}
+  .ft .logo svg{width:34px;height:28px}
+  .ft h2{color:#f7f3ea;font-size:clamp(2.1rem,3.9vw,3.4rem);line-height:1.08;margin:2.6rem 0 2rem;max-width:13ch;text-align:left}
+  .news{display:flex;background:#fff;border:2px solid #fff;border-radius:100px;padding:.3rem;max-width:420px;transition:border-color .25s}
+  .news:focus-within{border-color:var(--orange-2)}
+  .news input{flex:1;min-width:0;border:0;outline:0!important;background:none;color:#111;padding:0 1.1rem;font-size:.95rem}
+  .news input::placeholder{color:#6f6c64}
+  .news .btn{padding:.8rem 1.4rem;font-size:.92rem;box-shadow:none}
+  .news-msg{font-size:.86rem;color:#6fdca5;margin-top:.6rem;min-height:1.3em}
+  .ft-links{display:grid;grid-template-columns:1fr 1fr;gap:2.6rem 2rem}
+  .ft ul{list-style:none;display:grid;gap:.7rem;align-content:start}
+  .ft-links a,.ft-links button{font-family:var(--head);font-weight:500;font-size:1.3rem;letter-spacing:-.02em;color:#f7f3ea;background:none;border:0;padding:0;cursor:pointer;text-align:left;transition:color .25s}
+  .ft-links .ft-mail a{font-family:var(--body);font-weight:400;font-size:1rem;letter-spacing:0;color:#b9b3a6}
+  .ft-links .ft-mail{grid-column:1/-1;gap:.4rem}
+  .ft-links a:hover,.ft-links button:hover{color:var(--orange-2)}
+  .ft :focus-visible{outline:2px solid var(--orange-2);outline-offset:4px;border-radius:4px}
+  @media (max-width:980px){.ft-grid{grid-template-columns:minmax(0,1fr);gap:3.5rem}}
+  @media (max-width:640px){.ft-card{border-radius:28px 28px 0 0;padding:3rem 1.25rem}.ft-links a,.ft-links button{font-size:1.15rem}}
+
+  /* MODAL */
+  .modal{position:fixed;inset:0;z-index:80;display:grid;place-items:center;padding:1rem;background:rgba(17,17,17,.45);backdrop-filter:blur(6px);opacity:0;pointer-events:none;transition:opacity .35s}
+  .modal.open{opacity:1;pointer-events:auto}
+  .sheet{width:min(480px,100%);max-height:92vh;overflow:auto;background:var(--paper);border-radius:26px;padding:2rem;position:relative;transform:translateY(16px) scale(.98);transition:transform .4s var(--ease);box-shadow:0 40px 80px -30px rgba(0,0,0,.45)}
+  .modal.open .sheet{transform:none}
+  .sheet .x{position:absolute;top:1rem;right:1rem;width:38px;height:38px;border-radius:50%;border:0;background:#efede6;cursor:pointer;display:grid;place-items:center}
+  .sheet h3{font-size:1.6rem;margin:.2rem 0 .5rem}
+  #mBody > p{color:var(--muted);font-size:.92rem;margin-bottom:1.4rem}
+  .sheet .media{border-radius:16px;overflow:hidden;aspect-ratio:16/8;margin-bottom:1.2rem}
+  .sheet .media img{width:100%;height:100%;object-fit:cover}
+  .sheet ul.pts{list-style:none;display:grid;gap:.55rem;margin-bottom:1.5rem}
+  .sheet ul.pts li{display:flex;gap:.6rem;font-size:.92rem;color:var(--ink-2)}
+  .sheet ul.pts .ico{color:var(--orange);margin-top:2px}
+  .form{display:grid;gap:.85rem}
+  .form .row2{display:grid;grid-template-columns:1fr 1fr;gap:.85rem}
+  .field label{display:block;font-size:.8rem;font-weight:500;margin-bottom:.35rem;color:var(--ink-2)}
+  .field input,.field select,.field textarea{width:100%;border:1px solid #e2dfd5;background:#fff;border-radius:12px;padding:.75rem .9rem;font-size:.92rem;outline:none;transition:border-color .2s,box-shadow .2s}
+  .field input:focus,.field select:focus,.field textarea:focus{border-color:var(--orange);box-shadow:0 0 0 3px rgba(240,98,13,.15)}
+  .field.err input,.field.err select{border-color:#d93b3b}
+  .field .msg{font-size:.74rem;color:#d93b3b;margin-top:.25rem}.field .msg:empty{display:none}
+  .form .btn{width:100%;margin-top:.4rem}
+  .done{text-align:center;padding:1.4rem 0 .4rem}
+  .done .ok{width:64px;height:64px;border-radius:50%;background:#e3f5ea;color:var(--green);display:grid;place-items:center;margin:0 auto 1rem}
+  .done .ok .ico{width:30px;height:30px;stroke-width:2.2}
+  .done p{color:var(--muted);font-size:.92rem;margin:.5rem 0 1.4rem}
+  .toast{position:fixed;left:50%;bottom:1.6rem;transform:translate(-50%,20px);z-index:90;background:#1c1c1b;color:#fff;padding:.75rem 1.2rem;border-radius:100px;font-size:.88rem;opacity:0;pointer-events:none;transition:all .35s var(--ease)}
+  .toast.show{opacity:1;transform:translate(-50%,0)}
+
+  /* REVEAL */
+  .rv{opacity:0;transform:translateY(28px);transition:opacity 1s var(--ease),transform 1s var(--ease)}
+  .rv.in{opacity:1;transform:none}
+  .d1{transition-delay:.08s}.d2{transition-delay:.16s}.d3{transition-delay:.24s}
+
+  /* ===== Motion ===== */
+  .intro{display:none}
+  .anim .intro{display:grid;place-items:center;position:fixed;inset:0;z-index:200;background:#f7efe4;overflow:hidden;animation:introOut .95s cubic-bezier(.76,0,.24,1) 1.55s forwards}
+  .intro-in{display:grid;justify-items:center;animation:introLift .8s cubic-bezier(.76,0,.24,1) 1.5s forwards}
+  .intro-sky{width:220px;height:124px;overflow:hidden;border-bottom:2px solid #111;animation:introLine .8s cubic-bezier(.22,1,.36,1) both}
+  .intro-sky svg{display:block;width:220px;height:124px;overflow:visible}
+  .intro-sun{animation:introSun 1.1s cubic-bezier(.22,1,.36,1) .15s both}
+  .intro-rays{transform-origin:110px 124px;animation:introRays 1.2s cubic-bezier(.22,1,.36,1) .5s both}
+  .intro-name{display:flex;overflow:hidden;font-family:var(--head);font-weight:500;font-size:2.6rem;letter-spacing:-.035em;line-height:1.25;margin-top:.7rem}
+  .intro-name span{animation:introChar .7s cubic-bezier(.22,1,.36,1) calc(.45s + var(--i)*.045s) both}
+  @keyframes introLine{from{transform:scaleX(0)}}
+  @keyframes introSun{from{transform:translateY(90px)}}
+  @keyframes introRays{from{opacity:0;transform:scale(.6) rotate(-30deg)}}
+  @keyframes introChar{from{transform:translateY(110%)}}
+  @keyframes introLift{to{transform:translateY(22vh);opacity:0}}
+  @keyframes introOut{0%{border-radius:0}40%{border-radius:0 0 50% 50%/0 0 12% 12%}99%{visibility:visible}100%{transform:translateY(-101%);border-radius:0 0 50% 50%/0 0 12% 12%;visibility:hidden}}
+
+  /* headings: each word rises out of a mask */
+  .ws{display:inline-block;overflow:hidden;vertical-align:top;padding:.06em .05em .16em;margin:-.06em -.05em -.16em}
+  .ws > span{display:inline-block;transform:translateY(115%) rotate(5deg);transform-origin:0 100%;transition:transform 1.05s cubic-bezier(.22,1,.36,1);transition-delay:calc(var(--i)*.055s)}
+  .words.in .ws > span{transform:none}
+
+  /* hero */
+  /* navbar drops in as a small capsule, then opens across the page */
+  .anim .nav-bar{animation:navIn 1.7s cubic-bezier(.22,1,.36,1) .25s both paused}
+  .anim .ready .nav-bar{animation-play-state:running}
+  .anim .nav-bar > *{opacity:0;transition:opacity .6s ease 1.1s}
+  .anim .ready .nav-bar > *{opacity:1}
+  .anim .ready .nav-bar > .logo{transition-delay:.45s}
+  @keyframes navIn{0%{transform:translateY(-130%);clip-path:inset(0 calc(50% - 78px) round 100px)}38%{transform:none;clip-path:inset(0 calc(50% - 78px) round 100px)}99%{clip-path:inset(0 0 round 0)}100%{transform:none;clip-path:none}}
+  .anim .hero .sub.rv{transition-delay:.35s}
+  .anim .hero-media.rv{transform:translateY(110px) scale(.94);transition:opacity 1.1s ease .2s,transform 1.6s cubic-bezier(.22,1,.36,1) .2s}
+  .anim .hero-media.rv.in{transform:none}
+  .hero > .wrap{position:relative;z-index:2}
+  .hero-scene{position:absolute;inset:0}
+  .hs-svg,.hero-media img.sway{display:none}
+  .anim .hero-media img{transform:none;transition:none}
+  .anim .hero-scene{transform:scale(1.1);transition:transform 2.6s cubic-bezier(.22,1,.36,1) .2s;scale:calc(1 + var(--hs,0)*.07);translate:calc(var(--mx,0)*-9px) calc(var(--my,0)*-6px)}
+  .anim .hero-media.in .hero-scene{transform:none}
+  .anim .hs-svg{display:block;position:absolute;inset:0;width:100%;height:100%;overflow:visible;pointer-events:none}
+  .hero-scene.off *{animation-play-state:paused!important}
+  .h-pan{fill:#8fc4ff;opacity:0;mix-blend-mode:screen;animation:hPan 16s ease-in-out infinite;animation-delay:calc(var(--i)*1.5s)}
+  @keyframes hPan{0%,12%{opacity:0}20%{opacity:.5}30%{opacity:.14}55%,100%{opacity:0}}
+  .h-glint{animation:hGlint 5.33s cubic-bezier(.45,0,.4,1) infinite}
+  @keyframes hGlint{0%,25%{transform:translateX(1750px)}80%,100%{transform:translateX(380px)}}
+  .hg{mix-blend-mode:screen;opacity:.35;animation:hGlow 16s ease-in-out infinite,hFlick 3.4s ease-in-out infinite;animation-delay:0s,calc(var(--i)*-.7s);transform-box:fill-box;transform-origin:center}
+  @keyframes hGlow{0%{opacity:1}22%,62%{opacity:.25}82%,100%{opacity:1}}
+  @keyframes hFlick{50%{transform:scale(1.1)}}
+  .h-strip{fill:none;stroke:#fff1cf;stroke-width:9;stroke-linecap:round;opacity:.3;mix-blend-mode:screen;animation:hGlow 16s ease-in-out infinite}
+  .h-tv{opacity:0}
+  .ready .h-tv{animation:hTv .9s steps(1) 3.4s both}
+  @keyframes hTv{0%{opacity:0}20%{opacity:.8}32%{opacity:.1}50%{opacity:.9}62%{opacity:.4}75%,100%{opacity:1}}
+  .tv-l{stroke-dasharray:100;animation:hDraw 5s ease-in-out infinite}
+  @keyframes hDraw{0%{stroke-dashoffset:100}55%,100%{stroke-dashoffset:0}}
+  .tv-a{animation:hFade 5s ease-in-out infinite}
+  @keyframes hFade{0%,35%{opacity:0}65%,100%{opacity:1}}
+  .tv-b{transform-box:fill-box;transform-origin:50% 100%;animation:hBar 1.8s ease-in-out infinite alternate;animation-delay:calc(var(--i)*-.45s)}
+  @keyframes hBar{from{transform:scaleY(.4)}}
+  .h-led{fill:#48e08a;animation:hLed 1.5s ease-in-out infinite}
+  @keyframes hLed{50%{opacity:.2}}
+  .h-flow{opacity:0;transition:opacity .9s ease 1.9s}
+  .ready .h-flow{opacity:1}
+  .hl,.hd{fill:none;stroke-linejoin:round;stroke-linecap:round}
+  .hl{stroke:#ff8a35;stroke-opacity:.55;stroke-width:5;stroke-dasharray:100;stroke-dashoffset:100}
+  .ready .hl{stroke-dashoffset:0;transition:stroke-dashoffset 1.1s ease 1.9s}
+  .ready .hl.f2{transition-delay:2.7s;transition-duration:1.4s}.ready .hl.f3{transition-delay:3.7s;transition-duration:.5s}
+  .hd{stroke:#fff2dc;stroke-width:3;stroke-dasharray:4 18;animation:hDash 1s linear infinite;opacity:0}
+  .ready .hd{opacity:.95;transition:opacity .6s ease 3.8s}
+  @keyframes hDash{to{stroke-dashoffset:-22}}
+  .hp{fill:#fff;stroke:#ff7a1f;stroke-width:5;opacity:0}
+  .ready .hp{opacity:1;transition:opacity .6s ease 3.8s}
+  /* trees: soft-masked copies that lean in the breeze */
+  .anim .hero-media img.sway{display:block;position:absolute;inset:0;animation:hSway 5.5s ease-in-out infinite alternate}
+  .anim .hero-media img.sw-l{-webkit-mask:radial-gradient(ellipse 5.8% 15% at 6.8% 57%,#000 60%,transparent 100%);mask:radial-gradient(ellipse 5.8% 15% at 6.8% 57%,#000 60%,transparent 100%);transform-origin:6% 76%}
+  .anim .hero-media img.sw-r{-webkit-mask:radial-gradient(ellipse 4.6% 12% at 95.6% 61%,#000 60%,transparent 100%);mask:radial-gradient(ellipse 4.6% 12% at 95.6% 61%,#000 60%,transparent 100%);transform-origin:95% 76%;animation-delay:-2.5s}
+  @keyframes hSway{from{transform:rotate(-1deg)}to{transform:rotate(1.1deg)}}
+  .anim .hero .wrap{translate:0 calc(var(--hs,0)*90px);opacity:calc(1 - var(--hs,0)*1.1)}
+
+  /* feature cards */
+  .anim .f-card.rv{transform:translateY(110px) rotate(3deg) scale(.95);transition:opacity .8s ease,transform 1.2s cubic-bezier(.22,1,.36,1)}
+  .anim .f-card.rv:nth-child(2){transition-delay:.12s}.anim .f-card.rv:nth-child(3){transition-delay:.24s}.anim .f-card.rv:nth-child(4){transition-delay:.36s}
+  .anim .f-card.rv.in{transform:none}
+  .anim .f-card img{scale:1.14;translate:0 var(--py,0px);transition:transform 1.2s var(--ease),scale 1.8s cubic-bezier(.22,1,.36,1)}
+  .anim .f-card.rv:not(.in) img{scale:1.5}
+  .anim .f-card .txt > *{transition:transform .5s var(--ease)}
+  .anim .f-card:hover .txt > *{transform:translateY(-5px)}
+
+  /* why */
+  .anim .tabs.rv{opacity:1;transform:none}
+  .anim .tabs.rv .tab{opacity:0;transform:translateX(-36px);transition:opacity .8s ease,transform 1s cubic-bezier(.22,1,.36,1)}
+  .anim .tabs.rv .tab:nth-child(2){transition-delay:.1s}.anim .tabs.rv .tab:nth-child(3){transition-delay:.2s}.anim .tabs.rv .tab:nth-child(4){transition-delay:.3s}
+  .anim .tabs.rv.in .tab{opacity:1;transform:none}
+  .anim .tabs::before{transform-origin:0 0;transition:transform 1.4s cubic-bezier(.22,1,.36,1)}
+  .anim .tabs.rv:not(.in)::before{transform:scaleY(0)}
+  .anim .why-card.rv{transform:none;clip-path:inset(14% 10% 14% 10% round 60px);transition:opacity .7s ease,clip-path 1.4s cubic-bezier(.22,1,.36,1)}
+  .anim .why-card.rv.in{clip-path:inset(0 0 0 0 round 30px)}
+  .anim .why-card img{scale:1.12;translate:0 var(--py,0px);transition:opacity .6s var(--ease),scale 1.8s cubic-bezier(.22,1,.36,1)}
+  .anim .why-card.rv:not(.in) img{scale:1.4}
+
+  /* reviews */
+  .anim .t-left.rv{transform:translateY(40px) rotate(-4deg)}
+  .anim .t-left.rv.in{transform:none}
+  .anim .t-quote .q{transition:transform 1s cubic-bezier(.34,1.56,.64,1) .2s;transform-origin:0 100%}
+  .anim .rv:not(.in) .t-quote .q{transform:scale(0) rotate(-25deg)}
+  .qw{display:inline-block;animation:qw .6s cubic-bezier(.22,1,.36,1) calc(var(--i)*.022s) both}
+  @keyframes qw{from{opacity:0;transform:translateY(.45em)}}
+
+  /* solutions */
+  .anim .sol.rv{transform:none}
+  .anim .sol.rv .s-card{opacity:0;transform:translateY(80px) scale(.94);transition:opacity .8s ease,transform 1.1s cubic-bezier(.22,1,.36,1)}
+  .anim .sol.rv.in .s-card{opacity:1;transform:none}
+  .anim .sol.rv .s-card:nth-child(2){transition-delay:.1s}.anim .sol.rv .s-card:nth-child(3){transition-delay:.2s}.anim .sol.rv .s-card:nth-child(4){transition-delay:.3s}.anim .sol.rv .s-card:nth-child(5){transition-delay:.4s}
+  .anim .split{transform-origin:0 50%;transition:transform 1.3s cubic-bezier(.22,1,.36,1) .7s}
+  .anim .sol.rv:not(.in) .split{transform:scaleX(0)}
+  .anim .s-badge{animation:sunPulse 3s ease-in-out infinite}
+  @keyframes sunPulse{50%{scale:1.07;box-shadow:0 0 0 12px rgba(240,98,13,.16),0 0 40px rgba(240,98,13,.5)}}
+
+  /* CTA and footer */
+  .anim .cta-band.rv{transform:translateY(70px) scale(.94);transition:opacity .8s ease,transform 1.2s cubic-bezier(.22,1,.36,1)}
+  .anim .cta-band.rv.in{transform:none}
+  .anim .ph-d{translate:0 0;transition:translate 1.5s cubic-bezier(.22,1,.36,1) .25s;animation:phFloat 6s ease-in-out 2s infinite}
+  .anim .cta-band.rv:not(.in) .ph-d{translate:0 340px}
+  @keyframes phFloat{50%{margin-top:-9px}}
+  .anim .cta-deco path{stroke-dasharray:1600;animation:decoDraw 9s ease-in-out infinite alternate}
+  @keyframes decoDraw{from{stroke-dashoffset:1100}to{stroke-dashoffset:0}}
+  .anim .cta-copy .sub,.anim .badge-btn{transition:opacity .9s ease,transform 1s cubic-bezier(.22,1,.36,1),background .3s}
+  .anim .cta-band.rv .cta-copy .sub{transition-delay:.4s}.anim .cta-band.rv .badge-btn{transition-delay:.52s}.anim .cta-band.rv .badge-btn + .badge-btn{transition-delay:.62s}
+  .anim .cta-band.rv:not(.in) .cta-copy .sub,.anim .cta-band.rv:not(.in) .badge-btn{opacity:0;transform:translateY(26px)}
+  .anim .badge-btn:hover{transform:translateY(-3px)}
+
+  /* RESPONSIVE */
+  @media (max-width:1024px){
+    .links,.nav-r .login{display:none}
+    .burger{display:grid}
+    .f-grid{grid-template-columns:1fr 1fr}
+    .f-card:nth-child(n){margin-top:0}
+    .why-grid{grid-template-columns:1fr}
+    .why h2{margin-bottom:2rem}
+    .phones{position:relative;top:auto;right:auto;margin:2.5rem auto 0;height:400px}
+    .cta{padding-top:5rem}
+    .cta-copy{max-width:none;padding:4rem 3rem 0}
+    .sol{grid-template-columns:repeat(3,1fr)}
+    .sol > :last-child{grid-column:span 2}
+    .t-grid{grid-template-columns:1fr;gap:2.5rem}
+    .t-left .round{display:none}
+    .t-meta{padding-left:0;grid-template-columns:1fr 1fr}
+  }
+  @media (max-width:640px){
+    .nav-r .btn{display:none}
+    .hero{padding-top:110px}
+    .hero-media{width:124vw;margin-left:-12vw}
+    .plat-box{border-radius:28px 28px 0 0;padding-top:4rem}
+    .device-wrap{width:128vw;margin-left:-14vw}
+    .f-grid{grid-template-columns:1fr}
+    .phones{width:240px;height:360px}
+    .phone{width:200px;border-radius:40px}
+    .scr2{border-radius:34px}
+    .ph-d{left:12px;top:30px}
+    .ph-l{right:0}
+    .pl-tiles,.pl-batt{display:none}
+    .cta-band{border-radius:28px}
+    .cta-copy{padding:3rem 1.6rem 0}
+    .sol{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:78%;overflow-x:auto;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch;scrollbar-width:none;border-radius:26px}
+    .sol::-webkit-scrollbar{display:none}
+    .s-card{scroll-snap-align:center;min-height:300px}
+    .sol > :last-child{grid-column:auto}
+    .f-card{aspect-ratio:4/4.4}
+    .t-meta{grid-template-columns:1fr}
+    .eco-top{gap:.8rem}
+    .form .row2{grid-template-columns:1fr}
+  }
+  @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="intro" id="intro" aria-hidden="true"><div class="intro-in">
+  <div class="intro-sky"><svg viewBox="0 0 220 124"><g class="intro-rays" fill="none" stroke="#f0620d" stroke-width="6" stroke-linecap="round"><path d="M110 60V46" transform="rotate(-78 110 124)"/><path d="M110 60V46" transform="rotate(-52 110 124)"/><path d="M110 60V46" transform="rotate(-26 110 124)"/><path d="M110 60V46" transform="rotate(0 110 124)"/><path d="M110 60V46" transform="rotate(26 110 124)"/><path d="M110 60V46" transform="rotate(52 110 124)"/><path d="M110 60V46" transform="rotate(78 110 124)"/></g><circle class="intro-sun" cx="110" cy="124" r="46" fill="#f0620d"/></svg></div>
+  <div class="intro-name"><span style="--i:0">S</span><span style="--i:1">o</span><span style="--i:2">l</span><span style="--i:3">a</span><span style="--i:4">r</span><span style="--i:5">i</span><span style="--i:6">s</span></div>
+</div></div>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-logo" viewBox="0 0 40 32">
+    <circle cx="16" cy="18" r="6.5" fill="none" stroke="#f0620d" stroke-width="2.4"/>
+    <path d="M16 4v4M6 8l2.8 2.8M2 18h4M26 8l-2.8 2.8" stroke="#f0620d" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M12 28c9 0 17-4 24-14" fill="none" stroke="#f0620d" stroke-width="2.6" stroke-linecap="round"/>
+    <path d="M30 13l6 1 1-6" fill="none" stroke="#f0620d" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  </symbol>
+  <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></symbol>
+  <symbol id="i-battery" viewBox="0 0 24 24"><rect x="2" y="7" width="17" height="10" rx="2.5"/><path d="M22 10.5v3M6 10.5v3M9.5 10.5v3"/></symbol>
+  <symbol id="i-home" viewBox="0 0 24 24"><path d="M3.5 10.5L12 4l8.5 6.5V20a1 1 0 01-1 1h-15a1 1 0 01-1-1z"/><path d="M9.5 21v-6h5v6"/></symbol>
+  <symbol id="i-convert" viewBox="0 0 24 24"><path d="M4 9a8 8 0 0114-3l2 2"/><path d="M20 4v4h-4"/><path d="M20 15a8 8 0 01-14 3l-2-2"/><path d="M4 20v-4h4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 4v16h16"/><path d="M7.5 14l3.5-4 3 3 5-6"/></symbol>
+  <symbol id="i-gear" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 00.3 1.8l.1.1a2 2 0 11-2.8 2.8l-.1-.1a1.7 1.7 0 00-1.8-.3 1.7 1.7 0 00-1 1.5V21a2 2 0 11-4 0v-.1a1.7 1.7 0 00-1.1-1.5 1.7 1.7 0 00-1.8.3l-.1.1a2 2 0 11-2.8-2.8l.1-.1a1.7 1.7 0 00.3-1.8 1.7 1.7 0 00-1.5-1H3a2 2 0 110-4h.1a1.7 1.7 0 001.5-1.1 1.7 1.7 0 00-.3-1.8l-.1-.1a2 2 0 112.8-2.8l.1.1a1.7 1.7 0 001.8.3H9a1.7 1.7 0 001-1.5V3a2 2 0 114 0v.1a1.7 1.7 0 001 1.5 1.7 1.7 0 001.8-.3l.1-.1a2 2 0 112.8 2.8l-.1.1a1.7 1.7 0 00-.3 1.8V9a1.7 1.7 0 001.5 1H21a2 2 0 110 4h-.1a1.7 1.7 0 00-1.5 1z"/></symbol>
+  <symbol id="i-bolt" viewBox="0 0 24 24"><path d="M13 2L4 14h7l-1 8 9-12h-7l1-8z"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24"><path d="M5 19c0-9 6-14 15-14 0 9-5 15-14 15"/><path d="M5 19c3-4 6-6 10-8"/></symbol>
+  <symbol id="i-arrow" viewBox="0 0 24 24"><path d="M7 17L17 7M9 7h8v8"/></symbol>
+  <symbol id="i-left" viewBox="0 0 24 24"><path d="M14.5 6l-6 6 6 6"/></symbol>
+  <symbol id="i-right" viewBox="0 0 24 24"><path d="M9.5 6l6 6-6 6"/></symbol>
+  <symbol id="i-up" viewBox="0 0 24 24"><path d="M6 14.5l6-6 6 6"/></symbol>
+  <symbol id="i-x" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+  <symbol id="i-bell" viewBox="0 0 24 24"><path d="M6 8a6 6 0 1112 0c0 7 3 9 3 9H3s3-2 3-9M10 21h4"/></symbol>
+  <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></symbol>
+  <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 8h16M4 16h16"/></symbol>
+</svg>
+
+<!-- NAV -->
+<nav class="nav" id="nav" aria-label="Main">
+  <div class="nav-bar">
+    <a href="#home" class="logo" aria-label="Solaris home"><svg><use href="#i-logo"/></svg>Solaris</a>
+    <div class="links" id="links">
+      <i class="nav-pill" id="navPill" aria-hidden="true"></i>
+      <a href="#home" data-spy="home" class="on">Home</a>
+      <a href="#features" data-spy="features">Features</a>
+      <a href="#ecosystem" data-spy="ecosystem">Solutions</a>
+      <a href="#platform" data-spy="platform">Dashboard</a>
+    </div>
+    <div class="nav-r">
+      <button class="btn" data-open="start"><span class="roll"><span>Contact Us</span><span aria-hidden="true">Contact Us</span></span></button>
+      <button class="burger" id="burger" aria-label="Menu" aria-expanded="false" aria-controls="mm"><i></i><i></i></button>
+    </div>
+  </div>
+</nav>
+<div class="mm" id="mm" role="dialog" aria-label="Menu" data-lenis-prevent>
+  <a href="#home" data-spy="home" style="--i:0">Home</a>
+  <a href="#features" data-spy="features" style="--i:1">Features</a>
+  <a href="#ecosystem" data-spy="ecosystem" style="--i:2">Solutions</a>
+  <a href="#platform" data-spy="platform" style="--i:3">Dashboard</a>
+  <a href="#why" data-spy="why" style="--i:4">Insights</a>
+  <button class="btn btn-o" data-open="start" style="--i:5">Contact Us</button>
+</div>
+
+<!-- HERO -->
+<header class="hero" id="home">
+  <div class="wrap">
+    <h1 class="rv">Home Solar That Shows You Exactly What You Save</h1>
+    <div class="hero-ctas rv d3">
+      
+    </div>
+  </div>
+  <div class="hero-media rv d2" id="heroMedia">
+    <div class="hero-scene" id="heroScene">
+      <img src="assets/hero-cutaway.jpg" fetchpriority="high" alt="Cutaway of a family home running on rooftop solar panels and a home battery" />
+      <img class="sway sw-l" src="assets/hero-cutaway.jpg" alt="" aria-hidden="true" />
+      <img class="sway sw-r" src="assets/hero-cutaway.jpg" alt="" aria-hidden="true" />
+      <svg class="hs-svg" id="heroSvg" viewBox="0 0 1926 1218" aria-hidden="true">
+        <defs>
+          <radialGradient id="hgW"><stop offset="0" stop-color="#ffd58a" stop-opacity=".95"/><stop offset=".35" stop-color="#ffb84d" stop-opacity=".45"/><stop offset="1" stop-color="#ffab3d" stop-opacity="0"/></radialGradient>
+          <linearGradient id="hgG"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".75"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+          <clipPath id="hcPan"><path d="M580 202L1312 115L1523 343L760 446Z"/></clipPath>
+        </defs>
+        <g clip-path="url(#hcPan)"><polygon class="h-pan" style="--i:3" points="580,202 777,181 957,418 760,446"/><polygon class="h-pan" style="--i:2" points="777,181 965,158 1155,392 957,418"/><polygon class="h-pan" style="--i:1" points="965,158 1142,136 1338,367 1155,392"/><polygon class="h-pan" style="--i:0" points="1142,136 1312,115 1523,343 1338,367"/><g class="h-glint"><rect x="-150" y="60" width="240" height="460" fill="url(#hgG)" transform="skewX(38)"/></g></g>
+        <circle class="hg" style="--i:0" cx="1220" cy="600" r="230" fill="url(#hgW)"/><circle class="hg" style="--i:1" cx="380" cy="500" r="150" fill="url(#hgW)"/><circle class="hg" style="--i:2" cx="1610" cy="420" r="170" fill="url(#hgW)"/><circle class="hg" style="--i:3" cx="246" cy="690" r="150" fill="url(#hgW)"/><circle class="hg" style="--i:4" cx="109" cy="932" r="70" fill="url(#hgW)"/><circle class="hg" style="--i:5" cx="1823" cy="992" r="75" fill="url(#hgW)"/>
+        <path class="h-strip" d="M622 549L1672 401"/><path class="h-strip" d="M535 600V912"/><path class="h-strip" d="M1691 716V940"/>
+        <g class="h-tv" transform="matrix(1.48 .45 0 2.27 1325 566)"><rect width="100" height="60" fill="#141210"/><path d="M8 50H92M8 38H92" stroke="#fff" stroke-opacity=".12" stroke-width=".6"/><path class="tv-a" d="M8 50C24 49 30 22 48 20S72 46 92 50Z" fill="#f0620d" fill-opacity=".35"/><path class="tv-l" pathLength="100" d="M8 50C24 49 30 22 48 20S72 46 92 50" fill="none" stroke="#ff7425" stroke-width="2"/><text x="8" y="15" font-size="10" fill="#fff" font-family="Inter,sans-serif" font-weight="500" id="tvKw">4.82 kW</text></g>
+        <g class="h-tv" transform="matrix(.73 -.08 .02 .95 787 630)"><rect width="98" height="54" fill="#141210"/><rect class="tv-b" style="--i:0" x="12" y="34" width="9" height="14" fill="#f0620d"/><rect class="tv-b" style="--i:1" x="28" y="22" width="9" height="26" fill="#f0620d"/><rect class="tv-b" style="--i:2" x="44" y="10" width="9" height="38" fill="#f0620d"/><rect class="tv-b" style="--i:3" x="60" y="18" width="9" height="30" fill="#f0620d"/><rect class="tv-b" style="--i:4" x="76" y="28" width="9" height="20" fill="#f0620d"/></g>
+        <rect class="h-led" x="337" y="801" width="22" height="13" rx="2"/>
+        <g class="h-flow"><path class="hl f1" d="M672 326L470 352V735L432 742" pathLength="100"/><path class="hd f1" d="M672 326L470 352V735L432 742"/><path class="hl f2" d="M432 765L502 762L538 640L556 562L620 549L1660 402" pathLength="100"/><path class="hd f2" d="M432 765L502 762L538 640L556 562L620 549L1660 402"/><path class="hl f3" d="M1218 464V556" pathLength="100"/><path class="hd f3" d="M1218 464V556"/><path class="hl f3" d="M1400 439V586" pathLength="100"/><path class="hd f3" d="M1400 439V586"/><circle class="hp" r="9"><animateMotion dur="2.4s" begin="0s" repeatCount="indefinite" path="M672 326L470 352V735L432 742"/></circle><circle class="hp" r="9"><animateMotion dur="2.4s" begin="-1.2s" repeatCount="indefinite" path="M672 326L470 352V735L432 742"/></circle><circle class="hp" r="9"><animateMotion dur="4.2s" begin="0s" repeatCount="indefinite" path="M432 765L502 762L538 640L556 562L620 549L1660 402"/></circle><circle class="hp" r="9"><animateMotion dur="4.2s" begin="-1.4s" repeatCount="indefinite" path="M432 765L502 762L538 640L556 562L620 549L1660 402"/></circle><circle class="hp" r="9"><animateMotion dur="4.2s" begin="-2.8s" repeatCount="indefinite" path="M432 765L502 762L538 640L556 562L620 549L1660 402"/></circle><circle class="hp" r="9"><animateMotion dur="1.6s" begin="0s" repeatCount="indefinite" path="M1218 464V556"/></circle><circle class="hp" r="9"><animateMotion dur="1.6s" begin="-0.8s" repeatCount="indefinite" path="M1400 439V586"/></circle></g>
+      </svg>
+    </div>
+  </div>
+</header>
+
+<!-- FEATURES -->
+<section class="features" id="features">
+  <div class="wrap">
+    <h2 class="rv d1">Solar Monitoring That's Easy to Live With</h2>
+    <div class="f-grid">
+      <button class="f-card rv" data-feature="monitor" data-view="energy">
+        <img src="https://images.unsplash.com/photo-1613665813446-82a78c468a1d?auto=format&fit=crop&w=900&h=1300&q=90" alt="Rooftop solar panels catching the last light at sunset" loading="lazy" />
+        <div class="txt"><h3>Live Solar Monitoring</h3><p>See what your panels are making right now, and where every bit of it goes.</p></div>
+      </button>
+      <button class="f-card rv d1" data-feature="battery" data-view="battery">
+        <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?auto=format&fit=crop&w=900&h=1300&q=90" alt="Electric car charging at home from solar power" loading="lazy" />
+        <div class="txt"><h3>Home Battery Storage</h3><p>Save the afternoon sun for dinner, movie night and the odd power cut.</p></div>
+      </button>
+      <button class="f-card rv d2" data-feature="analytics" data-view="analysis">
+        <img src="https://images.unsplash.com/photo-1611365892117-00ac5ef43c90?auto=format&fit=crop&w=900&h=1300&q=90" alt="Solar panels on the roof of a modern building" loading="lazy" />
+        <div class="txt"><h3>Energy Use Insights</h3><p>Find out what's pushing your bill up, by the day, week or month.</p></div>
+      </button>
+      <button class="f-card rv d3" data-feature="proactive" data-view="panels">
+        <img src="https://images.unsplash.com/photo-1624397640148-949b1732bb0a?auto=format&fit=crop&w=900&h=1300&q=90" alt="Solar installer fitting a panel on a home roof" loading="lazy" />
+        <div class="txt"><h3>Early Fault Alerts</h3><p>If a panel starts slipping, you'll hear about it before it costs you.</p></div>
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- WHY -->
+<section class="why" id="why">
+  <div class="wrap why-grid">
+    <div>
+      <h2 class="rv d1">Lower Energy Bills, Without the Guesswork.</h2>
+      <div class="tabs rv d2" id="whyTabs" role="tablist">
+        <button class="tab on" role="tab" aria-selected="true"><i class="prog"></i><span class="dot"></span><div><b>See the whole picture</b><span>Solar, battery and grid at a glance.</span></div></button>
+        <button class="tab" role="tab" aria-selected="false"><i class="prog"></i><span class="dot"></span><div><b>Waste less power</b><span>Spot the appliances that cost you most.</span></div></button>
+        <button class="tab" role="tab" aria-selected="false"><i class="prog"></i><span class="dot"></span><div><b>Trust your panels</b><span>Know they're doing their job.</span></div></button>
+        <button class="tab" role="tab" aria-selected="false"><i class="prog"></i><span class="dot"></span><div><b>Get the timing right</b><span>Run things while the sun's out.</span></div></button>
+      </div>
+    </div>
+    <div class="why-card rv d2" id="whyCard">
+      <img id="whyImg" src="https://images.unsplash.com/photo-1600585154340-be6161a56a0c?auto=format&fit=crop&w=1800&q=90" alt="Modern solar home with warm lights on at dusk" />
+      <div class="callout" id="callout">
+        <b><svg class="ico"><use href="#i-sun"/></svg><span id="coT">See the whole picture</span></b>
+        <p id="coP">What you make, what you use and what you have saved up, all in one place.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TESTIMONIAL -->
+<section class="testi" id="testimonials" aria-labelledby="tHead">
+  <h2 class="sr" id="tHead">What Solar Homeowners Say About Solaris</h2>
+  <div class="wrap t-grid">
+    <div class="t-left rv">
+      <div class="t-photo"><img id="tPhoto" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=480&h=480&q=90" alt="" /></div>
+      <div class="t-cap"><span>Solar since</span><span id="tYear">2020</span></div>
+    </div>
+    <div class="rv d1" aria-live="polite">
+      <div class="t-quote">
+        <svg class="q" viewBox="0 0 44 36" aria-hidden="true"><path fill="#f0620d" d="M0 36V22C0 10 6 2 17 0l2 5c-6 2-9 6-9.5 12H18v19H0zm25 0V22c0-12 6-20 17-22l2 5c-6 2-9 6-9.5 12H43v19H25z"/></svg>
+        <blockquote id="tQuote">I used to dread opening the electricity bill. Now I can see what the roof made, what we used and what's left in the battery.</blockquote>
+      </div>
+      <div class="t-meta">
+        <div class="t-name"><b id="tName">Alex Morgan</b><span id="tRole">Solar Homeowner</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ECOSYSTEM -->
+<section class="eco" id="ecosystem">
+  <div class="wrap">
+    <div class="eco-top">
+      <h2 class="rv">Everything Your Home Needs<br />to Run on Sunshine</h2>
+    </div>
+    <div class="sol rv d1">
+      <article class="s-card">
+        <h3>Solar Panels</h3>
+        <p>Put your roof to work every day</p>
+        <div class="s-img wide"><img src="https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=640&h=520&q=90" srcset="https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=640&h=520&q=90 1x, https://images.unsplash.com/photo-1558449028-b53a39d100fc?auto=format&fit=crop&w=1280&h=1040&q=90 2x" alt="Solar panels under a clear blue sky" loading="lazy" decoding="async" /></div>
+      </article>
+      <article class="s-card">
+        <h3>Battery Storage</h3>
+        <p>Keep the lights on after dark</p>
+        <div class="s-img corner"><img src="https://images.unsplash.com/photo-1619641805634-b867f535071c?auto=format&fit=crop&w=560&h=480&q=90" srcset="https://images.unsplash.com/photo-1619641805634-b867f535071c?auto=format&fit=crop&w=560&h=480&q=90 1x, https://images.unsplash.com/photo-1619641805634-b867f535071c?auto=format&fit=crop&w=1120&h=960&q=90 2x" alt="Close-up of cells used in home battery storage" loading="lazy" decoding="async" /></div>
+      </article>
+      <article class="s-card s-dark">
+        <span class="s-badge"><svg class="ico"><use href="#i-sun"/></svg></span>
+        <p class="big">The sun comes up anyway. Put it to <span>work</span>.</p>
+      </article>
+      <article class="s-card s-est" id="solEst" tabindex="0" role="link" aria-label="Estimated savings. Request your personalised plan">
+        <div class="top">
+          <small>What you could save</small>
+          <b id="solTotal">$1,728</b>
+          <span>A year, example home</span>
+          <div class="split" aria-hidden="true"><i class="o" style="flex:65"></i><i class="g" style="flex:22"></i><i class="k" style="flex:13"></i></div>
+        </div>
+        <ul>
+          <li><i class="o"></i>Solar Panels <b id="solA">$1,123</b></li>
+          <li><i class="g"></i>Battery <b id="solB">$380</b></li>
+          <li><i class="k"></i>Smart Controls <b id="solC">$225</b></li>
+        </ul>
+      </article>
+      <article class="s-card">
+        <h3>Smart Controls</h3>
+        <p>Let your home do the timing</p>
+        <div class="s-img corner thermo"><img src="https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?auto=format&fit=crop&w=560&h=480&q=90" srcset="https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?auto=format&fit=crop&w=560&h=480&q=90 1x, https://images.unsplash.com/photo-1545259741-2ea3ebf61fa3?auto=format&fit=crop&w=1120&h=960&q=90 2x" alt="Smart thermostat controlling home energy use" loading="lazy" decoding="async" /></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PLATFORM -->
+<section class="platform" id="platform">
+  <div class="plat-box">
+    <h2 class="rv d1">Your Whole Solar System,<br />on One Screen</h2>
+    <p class="lead rv d2">Here's the Solaris solar dashboard. Have a play and see how your home could run.</p>
+
+    <div class="device-wrap rv d2" id="device">
+      <img class="hands" src="assets/platform-device.jpg" alt="Hands holding a tablet with the Solaris home solar monitoring dashboard" />
+      <div class="slot" id="slot">
+        <div class="scr" id="scr">
+          <span class="s-logo"><svg><use href="#i-logo"/></svg>Solaris</span>
+
+          <div class="s-tabs" id="appTabs" role="tablist" aria-label="Dashboard views">
+            <button class="on" data-view="overview">Overview</button>
+            <button data-view="energy">Energy</button>
+            <button data-view="panels">Panels</button>
+            <button data-view="battery">Battery</button>
+            <button data-view="analysis">Analysis</button>
+            <button data-view="reports">Reports</button>
+          </div>
+
+          <div class="s-tools">
+            <label class="s-search"><svg class="ico" style="width:11px;height:11px"><use href="#i-search"/></svg><span class="sr">Search dashboard views</span><input id="appSearch" placeholder="Search" /></label>
+            <button class="s-ib" id="bell" aria-label="Notifications"><svg class="ico"><use href="#i-bell"/></svg><span class="badge"></span></button>
+            <button class="s-ib" data-view="reports" aria-label="Reports and settings"><svg class="ico"><use href="#i-gear"/></svg></button>
+            <img class="s-me" src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=200&h=200&q=90" alt="Account" />
+          </div>
+
+          <div class="notes" id="notes">
+            <h6>Notifications</h6>
+            <ul>
+              <li><b>Your battery is full</b>It hit 100% at 13:42 today.</li>
+              <li><b>Panel D4 needs a look</b>It is running 12% behind the others. A clean usually helps.</li>
+              <li><b>Your November report is in</b>You will find it under Reports.</li>
+            </ul>
+          </div>
+
+          <div class="s-title"><h4 id="viewTitle">Solar Energy Management</h4><p id="viewSub">Here is how your home is doing right now.</p></div>
+
+          <div class="s-side" id="sSide">
+            <button class="on" data-view="overview" aria-label="Overview"><svg class="ico"><use href="#i-sun"/></svg></button>
+            <button data-view="energy" aria-label="Energy flow"><svg class="ico"><use href="#i-chart"/></svg></button>
+            <button data-view="battery" aria-label="Battery"><svg class="ico"><use href="#i-battery"/></svg></button>
+            <button data-view="panels" aria-label="Panels"><svg class="ico"><use href="#i-gear"/></svg></button>
+          </div>
+
+          <!-- center views -->
+          <div class="view s-scene on" data-v="overview">
+            <img src="assets/platform-scene.jpg" alt="Modern home with rooftop solar panels among trees" />
+            <button class="tag" id="sysTag"><span class="live-dot"></span>All systems normal</button>
+          </div>
+          <div class="view s-view" data-v="energy">
+            <h5><span id="enTitle">Production vs consumption · today</span> <span class="legend"><span><i style="background:#f0620d"></i>Production</span><span><i style="background:#2b2b2b"></i>Consumption</span></span></h5>
+            <svg class="chart" id="energyChart" viewBox="0 0 520 344" preserveAspectRatio="none"></svg>
+          </div>
+          <div class="view s-view" data-v="panels">
+            <h5>Module status <span style="color:var(--muted)">Select a panel</span></h5>
+            <div class="panels-grid" id="pvGrid"></div>
+            <div class="pv-info" id="pvInfo">23 of 24 panels performing normally.</div>
+          </div>
+          <div class="view s-view" data-v="battery">
+            <h5>Home battery · 13.5 kWh</h5>
+            <div class="batt-big">
+              <div class="ring ring-lg" id="battRing" style="--v:82"><div><b id="battPct">82%</b><small id="battState">Charging</small></div></div>
+              <div class="stat-list">
+                <div>Charge rate <b id="battRate">+2.3 kW</b></div>
+                <div>Backup available <b id="battBackup">29 hrs</b></div>
+                <div>Battery health <b>97%</b></div>
+                <div>Cycles this year <b>214</b></div>
+              </div>
+            </div>
+          </div>
+          <div class="view s-view" data-v="analysis">
+            <h5>Weekly energy (kWh) <span class="legend"><span><i style="background:#f0620d"></i>Produced</span><span><i style="background:#d8d2c6"></i>Used</span></span></h5>
+            <svg class="chart" id="weekChart" viewBox="0 0 520 344" preserveAspectRatio="none"></svg>
+          </div>
+          <div class="view s-view" data-v="reports">
+            <h5>Reports <span style="color:var(--muted)">CSV downloads</span></h5>
+            <ul class="rep" id="repList"></ul>
+          </div>
+
+          <!-- right: conditions -->
+          <div class="card c-cond">
+            <h6><span id="wxH">Today's Conditions</span></h6>
+            <div class="wx">
+              <div class="t"><svg class="ico"><use href="#i-sun"/></svg><b id="wxT">18°C</b><small id="wxS">Clear Sky</small></div>
+              <ul id="wxL"><li>Irradiance <b>5.5 kWh/m²</b></li><li>Cloud cover <b>8%</b></li><li>Wind speed <b>5.5 m/s</b></li><li>UV Index <b>6</b></li></ul>
+            </div>
+            <div class="sun-row">
+              <div><svg class="ico"><use href="#i-sun"/></svg><span>Sunrise</span><b>06:08 AM</b></div>
+              <div><svg class="ico"><use href="#i-sun"/></svg><span>Sunset</span><b>06:21 PM</b></div>
+            </div>
+            <div class="fc"><span>Forecast</span>
+              <div class="row" id="fcRow"></div>
+            </div>
+          </div>
+
+          <!-- bottom left -->
+          <div class="s-period" id="period">
+            <button class="on" data-p="live"><span class="live-dot" style="width:6px;height:6px"></span>Live</button>
+            <button data-p="day">Day</button><button data-p="week">Week</button><button data-p="month">Month</button><button data-p="year">Year</button>
+          </div>
+          <div class="card c-kpi">
+            <div class="kpis">
+              <div class="kpi"><small><svg class="ico"><use href="#i-sun"/></svg>Production</small><b id="kProd">4.42<em>kW</em></b><div class="bar-mini"><i id="kProdB"></i></div></div>
+              <div class="kpi"><small><svg class="ico"><use href="#i-home"/></svg>Consumption</small><b id="kCons">2.16<em>kW</em></b><div class="bar-mini"><i id="kConsB"></i></div></div>
+              <div class="kpi"><small><svg class="ico"><use href="#i-bolt"/></svg>Grid</small><b id="kGrid">86<em>%</em></b><div class="bar-mini"><i id="kGridB"></i></div></div>
+            </div>
+          </div>
+          <div class="card c-pan" data-view="panels" tabindex="0" role="button">
+            <h6>Solar Panels <svg class="ico"><use href="#i-arrow"/></svg></h6>
+            <div class="dev">
+              <img src="https://images.unsplash.com/photo-1509391366360-2e959784a276?auto=format&fit=crop&w=480&h=380&q=90" alt="" />
+              <div>
+                <div class="meter"><span>Panel Efficiency</span><b>94%</b></div><div class="bar-mini"><i data-w="94"></i></div>
+                <div class="meter"><span>Panel Performance</span><b>88%</b></div><div class="bar-mini"><i data-w="88"></i></div>
+              </div>
+            </div>
+          </div>
+          <div class="card c-inv" data-view="panels" tabindex="0" role="button">
+            <h6>Inverter <span style="color:var(--green);font-size:10px">Online</span></h6>
+            <div class="dev">
+              <img src="https://images.unsplash.com/photo-1544724569-5f546fd6f2b5?auto=format&fit=crop&w=480&h=380&q=90" alt="" />
+              <div>
+                <div class="meter"><span>Inverter Efficiency</span><b>96%</b></div><div class="bar-mini"><i data-w="96"></i></div>
+                <div class="meter"><span>Load Capacity</span><b>62%</b></div><div class="bar-mini"><i data-w="62"></i></div>
+              </div>
+            </div>
+          </div>
+
+          <!-- bottom middle -->
+          <div class="card c-eff" data-view="analysis" tabindex="0" role="button">
+            <h6>Solar Energy Efficiency <svg class="ico"><use href="#i-arrow"/></svg></h6>
+            <b class="big" id="effVal">94.8%</b><span class="up">↑ 2.3%</span>
+            <div class="dots" id="dots"></div>
+            <div class="x-lbl" id="effLbl"><span>06:00</span><span>09:00</span><span>12:00</span><span>15:00</span><span>18:00</span><span>21:00</span></div>
+          </div>
+
+          <!-- bottom right -->
+          <div class="card c-bal" data-view="energy" tabindex="0" role="button">
+            <h6>Energy Balance <span style="color:var(--muted)" id="balLbl">Today</span></h6>
+            <div class="bal">
+              <div class="ring ring-sm" id="balRing" style="--v:0"><div><b id="balTotal">28.6</b><small>kWh produced</small></div></div>
+              <div class="hbars" id="hbars"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="fold" id="fold" aria-hidden="true" inert>
+        <div class="fold-dev">
+          <div class="f-half f-l"><div class="f-face"><div class="f-clip" id="fClipL"></div><i class="f-shade"></i></div></div>
+          <div class="f-half f-r">
+            <div class="f-face"><div class="f-clip" id="fClipR"></div><i class="f-shade"></i></div>
+            <div class="f-back"><div class="f-cover"><i class="f-cam"></i>
+              <span class="f-date" id="fDate">Thursday, 10 December</span>
+              <span class="f-time" id="fTime">9:41</span>
+              <div class="f-stat"><div><span>Producing now</span><b id="fKw">4.8 kW</b></div><span class="logo"><svg><use href="#i-logo"/></svg>Solaris</span></div>
+            </div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <p class="plat-hint rv">Tap any tab, card or time range. You can't break anything.</p>
+  </div>
+</section>
+
+<!-- CTA -->
+<section class="cta" id="contact">
+  <div class="wrap">
+    <div class="cta-band rv">
+      <div class="cta-deco" aria-hidden="true">
+        <svg viewBox="0 0 1160 400" preserveAspectRatio="none">
+          <path d="M-20 300 C 180 250, 260 420, 470 360 S 760 180, 1180 260"/>
+          <path d="M300 -20 C 360 90, 520 120, 600 60 S 820 -30, 900 40"/>
+          <path d="M-40 110 C 120 60, 200 160, 330 120"/>
+          <path d="M860 420 C 900 330, 1040 300, 1190 340"/>
+        </svg>
+      </div>
+      <div class="cta-copy">
+        <h2>Find Out What Solar Could Save Your Home</h2>
+        <p class="sub">Tell us a little about your place and we'll put together a free solar plan. It takes about a minute.</p>
+        <div class="badges">
+          <button class="badge-btn" data-open="start"><svg class="ico"><use href="#i-sun"/></svg><span><small>Free, no obligation</small><b>Get My Solar Plan</b></span></button>
+          <a class="badge-btn" href="#platform"><svg class="ico"><use href="#i-chart"/></svg><span><small>Have a look first</small><b>Try the Dashboard</b></span></a>
+        </div>
+      </div>
+      <div class="phones" aria-hidden="true">
+
+        <div class="phone ph-d"><div class="scr2">
+          <span class="island"></span>
+          <div class="sbar"><span>9:41</span><span><svg viewBox="0 0 17 10"><g fill="currentColor"><rect x="0" y="6" width="3" height="4" rx=".7"/><rect x="4.5" y="4" width="3" height="6" rx=".7"/><rect x="9" y="2" width="3" height="8" rx=".7"/><rect x="13.5" y="0" width="3" height="10" rx=".7"/></g></svg><svg viewBox="0 0 24 10"><rect x=".5" y=".5" width="20" height="9" rx="2.5" fill="none" stroke="currentColor" opacity=".45"/><rect x="2" y="2" width="15" height="6" rx="1.5" fill="currentColor"/><rect x="21.5" y="3.5" width="1.5" height="3" rx=".7" fill="currentColor" opacity=".45"/></svg></span></div>
+          <div class="pd-top"><b>Energy flow</b><span><span class="live-dot" style="width:6px;height:6px"></span>Live</span></div>
+          <svg class="pd-flow" viewBox="0 0 220 230">
+            <defs><radialGradient id="sunG"><stop offset="0" stop-color="#ff8b3d" stop-opacity=".6"/><stop offset="1" stop-color="#ff8b3d" stop-opacity="0"/></radialGradient></defs>
+            <path class="ln" d="M110 58 L110 108"/><path class="fl" d="M110 58 L110 108"/>
+            <path class="ln" d="M96 140 C 76 160, 56 160, 48 176"/><path class="fl" d="M96 140 C 76 160, 56 160, 48 176"/>
+            <path class="ln" d="M124 140 C 144 160, 164 160, 172 176"/><path class="fl g" d="M124 140 C 144 160, 164 160, 172 176"/>
+            <path class="ln" d="M92 40 C 50 52, 34 110, 40 170"/><path class="fl" style="animation-duration:2s" d="M92 40 C 50 52, 34 110, 40 170"/>
+            <circle cx="110" cy="38" r="34" fill="url(#sunG)"/>
+            <circle cx="110" cy="38" r="20" fill="#f0620d"/><use href="#i-sun" x="100" y="28" width="20" height="20" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="nd" cx="110" cy="124" r="20"/><use href="#i-home" x="100" y="114" width="20" height="20" fill="none" stroke="#fff" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="nd" cx="44" cy="192" r="18"/><use href="#i-battery" x="35" y="183" width="18" height="18" fill="none" stroke="#ffb27d" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <circle class="nd" cx="176" cy="192" r="18"/><use href="#i-bolt" x="167" y="183" width="18" height="18" fill="none" stroke="#5fd394" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+            <text class="lb" x="160" y="34">SOLAR</text><text class="vl" x="160" y="45" id="ctaKw">4.42 kW</text>
+            <text class="lb" x="160" y="121">HOME</text><text class="vl" x="160" y="132">2.10 kW</text>
+            <text class="lb" x="44" y="223">BATTERY</text><text class="vl" x="72" y="196" style="text-anchor:start">+1.6</text>
+            <text class="lb" x="176" y="223">GRID</text><text class="vl" x="148" y="196" style="text-anchor:end">+0.7</text>
+          </svg>
+          <div class="pd-big"><small>Self-powered today</small><strong>91%</strong>
+            <div class="bars"><i style="height:30%"></i><i style="height:45%"></i><i style="height:60%"></i><i class="on" style="height:85%"></i><i class="on" style="height:100%"></i><i class="on" style="height:92%"></i><i class="on" style="height:78%"></i><i style="height:55%"></i><i style="height:38%"></i><i style="height:24%"></i></div>
+          </div>
+        </div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="ft" id="footer">
+  <div class="ft-card rv">
+    <div class="ft-grid">
+      <div>
+        <a href="#home" class="logo"><svg><use href="#i-logo"/></svg>Solaris</a>
+        <h2>Good things come from your roof.</h2>
+        <form class="news" id="newsForm" novalidate>
+          <label class="sr" for="newsEmail">Email address</label>
+          <input id="newsEmail" type="email" placeholder="Email for solar tips" autocomplete="email" required />
+          <button class="btn btn-o" type="submit">Subscribe</button>
+        </form>
+        <div class="news-msg" id="newsMsg" aria-live="polite"></div>
+      </div>
+      <nav class="ft-links" aria-label="Footer">
+        <ul><li><a href="#features">Features</a></li><li><a href="#platform">Dashboard</a></li><li><a href="#ecosystem">Solutions</a></li></ul>
+        <ul><li><a href="#why">Why Solaris</a></li><li><a href="#testimonials">Reviews</a></li><li><button data-open="start">Get a plan</button></li></ul>
+        <ul class="ft-mail"><li><a href="mailto:hello@solaris.example">hello@solaris.example</a></li><li><a href="tel:+18005550199">+1 (800) 555-0199</a></li></ul>
+      </nav>
+    </div>
+  </div>
+</footer>
+
+
+<!-- MODAL -->
+<div class="modal" id="modal" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="sheet" id="sheet" data-lenis-prevent>
+    <button class="x" data-close aria-label="Close"><svg class="ico"><use href="#i-x"/></svg></button>
+    <div id="mBody"></div>
+  </div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js"></script>
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  const $$ = (s, r = document) => [...r.querySelectorAll(s)];
+  const U = (id, w, h) => `https://images.unsplash.com/photo-${id}?auto=format&fit=crop&w=${w}${h ? `&h=${h}` : ''}&q=90`;
+
+  /* ---------- Toast ---------- */
+  let toastT;
+  function toast(msg) {
+    const t = $('toast'); t.textContent = msg; t.classList.add('show');
+    clearTimeout(toastT); toastT = setTimeout(() => t.classList.remove('show'), 2600);
+  }
+
+  /* ---------- Smooth momentum scrolling ---------- */
+  const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const lenis = (window.Lenis && !reduced) ? new Lenis({
+    duration: 1.2,
+    easing: t => 1 - Math.pow(1 - t, 4),
+    smoothWheel: true,
+    wheelMultiplier: 0.95,
+    touchMultiplier: 1.5,
+  }) : null;
+  if (lenis) requestAnimationFrame(function raf(t) { lenis.raf(t); requestAnimationFrame(raf); });
+  const lockScroll = on => { if (lenis) on ? lenis.stop() : lenis.start(); };
+  function goTo(target) {
+    const el = typeof target === 'string' ? document.querySelector(target) : target;
+    if (!el) return;
+    if (el.id === 'home') { lenis ? lenis.scrollTo(0, { duration: 1.4 }) : scrollTo({ top: 0, behavior: 'smooth' }); return; }
+    if (lenis) lenis.scrollTo(el, { offset: -80, duration: 1.4 });
+    else el.scrollIntoView({ behavior: 'smooth' });
+  }
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]');
+    if (!a) return;
+    const id = a.getAttribute('href');
+    if (id.length < 2 || !document.querySelector(id)) return;
+    e.preventDefault();
+    goTo(id);
+    history.replaceState(null, '', id);
+  });
+
+  /* ---------- Nav: scroll state, scroll-spy, mobile menu ---------- */
+  const nav = $('nav');
+  const onScroll = () => {
+    nav.classList.toggle('scrolled', scrollY > 20);
+  };
+  addEventListener('scroll', onScroll, { passive: true }); onScroll();
+
+  const spyIds = ['home', 'features', 'why', 'platform', 'ecosystem'];
+  const spyLinks = $$('[data-spy]');
+  // Sliding pill: rests on the active link, follows the one you hover
+  const pill = $('navPill'), navLinks = $$('#links a');
+  let hoverLink = null;
+  const movePill = () => {
+    const el = hoverLink || navLinks.find(a => a.classList.contains('on'));
+    navLinks.forEach(a => a.classList.toggle('lit', a === el));
+    pill.style.opacity = el ? 1 : 0;
+    if (el) { pill.style.width = el.offsetWidth + 'px'; pill.style.transform = `translateX(${el.offsetLeft}px)`; }
+  };
+  navLinks.forEach(a => {
+    a.addEventListener('pointerenter', () => { hoverLink = a; movePill(); });
+    a.addEventListener('focus', () => { hoverLink = a; movePill(); });
+    a.addEventListener('blur', () => { hoverLink = null; movePill(); });
+  });
+  $('links').addEventListener('pointerleave', () => { hoverLink = null; movePill(); });
+  new ResizeObserver(movePill).observe($('links'));
+  const setActive = id => {
+    spyLinks.forEach(a => {
+      const on = a.dataset.spy === id;
+      a.classList.toggle('on', on);
+      on ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current');
+    });
+    movePill();
+  };
+  const spy = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) setActive(e.target.id === 'testimonials' ? 'platform' : e.target.id); });
+  }, { rootMargin: '-45% 0px -50% 0px' });
+  spyIds.forEach(id => spy.observe($(id)));
+
+  const mm = $('mm'), burger = $('burger');
+  const menu = open => { mm.classList.toggle('open', open); burger.setAttribute('aria-expanded', open); document.body.style.overflow = open ? 'hidden' : ''; lockScroll(open); };
+  burger.onclick = () => menu(!mm.classList.contains('open'));
+  $$('#mm a, #mm button[data-open]').forEach(a => a.addEventListener('click', () => menu(false)));
+
+  /* ---------- Reveal ---------- */
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting) return;
+    e.target.classList.add('in'); io.unobserve(e.target); settle(e.target);
+    if (e.target.id === 'device') startDashboard();
+  }), { threshold: 0.12 });
+  // Headings split into words that rise on reveal
+  if (!reduced) $$('.hero h1, section h2, footer h2').forEach(el => {
+    let i = 0;
+    const split = text => {
+      const out = document.createDocumentFragment();
+      text.split(/(\s+)/).forEach(t => {
+        if (!t.trim()) { if (t) out.append(' '); return; }
+        const w = document.createElement('span'), s = document.createElement('span');
+        w.className = 'ws'; s.textContent = t; s.style.setProperty('--i', i++); w.append(s); out.append(w);
+      });
+      return out;
+    };
+    [...el.childNodes].forEach(n => { if (n.nodeType === 3) n.replaceWith(split(n.textContent)); });
+    el.classList.remove('rv', 'd1', 'd2', 'd3'); el.classList.add('words');
+  });
+  // Once revealed, drop the reveal classes so hover effects get their own timing back
+  const settle = el => setTimeout(() => el.classList.remove('rv', 'd1', 'd2', 'd3'), 2200);
+  const heroEls = $$('.hero .rv, .hero .words');
+  const openHero = () => { document.body.classList.add('ready'); heroEls.forEach(el => { el.classList.add('in'); settle(el); }); };
+  if (reduced) openHero(); else { setTimeout(openHero, 1750); setTimeout(() => $('intro').remove(), 2800); }
+  $$('.rv, .words').forEach(el => { if (!heroEls.includes(el)) io.observe(el); });
+
+  // Hero house: pause when off screen, keep the TV reading live
+  if (!reduced) {
+    const hsc = $('heroScene'), hsv = $('heroSvg');
+    new IntersectionObserver(es => es.forEach(e => {
+      hsc.classList.toggle('off', !e.isIntersecting);
+      e.isIntersecting ? hsv.unpauseAnimations() : hsv.pauseAnimations();
+    })).observe($('heroMedia'));
+    setInterval(() => { if (!hsc.classList.contains('off')) $('tvKw').textContent = (4.6 + Math.random() * .5).toFixed(2) + ' kW'; }, 2000);
+  }
+
+  // Scroll and pointer parallax
+  if (!reduced) {
+    const heroEl = $('home'), hm = $('heroMedia'), par = $$('.f-card, .why-card');
+    let pt = 0;
+    const parallax = () => {
+      pt = 0; const vh = innerHeight;
+      heroEl.style.setProperty('--hs', Math.min(1, Math.max(0, scrollY / (vh * .8))).toFixed(3));
+      par.forEach(c => {
+        const r = c.getBoundingClientRect(); if (r.bottom < -50 || r.top > vh + 50) return;
+        const k = Math.max(-1, Math.min(1, (r.top + r.height / 2 - vh / 2) / vh));
+        c.style.setProperty('--py', (k * -r.height * .055).toFixed(1) + 'px');
+      });
+    };
+    const ask = () => { if (!pt) pt = requestAnimationFrame(parallax); };
+    addEventListener('scroll', ask, { passive: true }); addEventListener('resize', ask); parallax();
+    if (matchMedia('(hover:hover)').matches) {
+      let tx = 0, ty = 0, cx = 0, cy = 0, run = 0;
+      const ease = () => {
+        cx += (tx - cx) * .07; cy += (ty - cy) * .07;
+        hm.style.setProperty('--mx', cx.toFixed(3)); hm.style.setProperty('--my', cy.toFixed(3));
+        run = Math.abs(tx - cx) + Math.abs(ty - cy) > .004 ? requestAnimationFrame(ease) : 0;
+      };
+      heroEl.addEventListener('pointermove', e => { tx = e.clientX / innerWidth * 2 - 1; ty = e.clientY / innerHeight * 2 - 1; if (!run) run = requestAnimationFrame(ease); });
+    }
+    // Count up the savings total when Solutions appears
+    const tot = $('solTotal');
+    new IntersectionObserver((es, o) => es.forEach(e => {
+      if (!e.isIntersecting) return; o.disconnect();
+      const end = +tot.textContent.replace(/\D/g, ''), t0 = performance.now();
+      requestAnimationFrame(function step(t) {
+        const k = Math.min(1, Math.max(0, (t - t0) / 1600));
+        tot.textContent = '$' + Math.round(end * (1 - Math.pow(1 - k, 4))).toLocaleString('en-US');
+        if (k < 1) requestAnimationFrame(step);
+      });
+    }), { threshold: .4 }).observe(tot);
+  }
+
+
+  /* ---------- Why tabs ---------- */
+  const whyData = [
+    { t: 'See the whole picture', p: 'What you make, what you use and what you have saved up, all in one place.', s: [['4.8 kW', 'Solar Output'], ['98%', 'System Health'], ['82%', 'Battery']], img: '1600585154340-be6161a56a0c' },
+    { t: 'Waste less power', p: 'Find the hungry appliances and move them to sunny hours.', s: [['-31%', 'Peak Usage'], ['6.2 kWh', 'Shifted Daily'], ['$62', 'Saved / Month']], img: '1568605114967-8130f3a36994' },
+    { t: 'Trust your panels', p: 'Check on every panel, and get a nudge if one falls behind.', s: [['24/24', 'Panels Online'], ['94%', 'Efficiency'], ['0', 'Open Alerts']], img: '1605980413988-9ff24c537935' },
+    { t: 'Get the timing right', p: 'Sun forecasts tell you when to use power, store it or sell it back.', s: [['46 kWh', 'Forecast Today'], ['11–15h', 'Peak Window'], ['8.7 kWh', 'Export Plan']], img: '1559302504-64aae6ca6b6d' },
+  ];
+  whyData.forEach(d => { const i = new Image(); i.src = U(d.img, 1800); });
+  const tabs = $$('#whyTabs .tab'), tabsBox = $('whyTabs');
+  let wi = 0, wTimer, wPaused = false;
+  function setWhy(i) {
+    wi = i;
+    tabs.forEach((t, j) => {
+      t.classList.toggle('on', j === i); t.setAttribute('aria-selected', j === i);
+      const p = t.querySelector('.prog'); p.style.animation = 'none'; void p.offsetHeight; p.style.animation = '';
+    });
+    const d = whyData[i], img = $('whyImg'), co = $('callout');
+    img.style.opacity = .2; co.style.opacity = 0;
+    setTimeout(() => {
+      img.src = U(d.img, 1800);
+      $('coT').textContent = d.t; $('coP').textContent = d.p;
+      d.s.forEach(([v, l], k) => { const sv = $('s' + (k + 1)), lv = $('l' + (k + 1)); if (sv) sv.textContent = v; if (lv) lv.textContent = l; });
+      img.style.opacity = 1; co.style.opacity = 1;
+    }, 300);
+    schedule();
+  }
+  function schedule() { clearTimeout(wTimer); if (!wPaused) wTimer = setTimeout(() => setWhy((wi + 1) % tabs.length), 6000); }
+  tabs.forEach((t, i) => t.onclick = () => setWhy(i));
+  [tabsBox, $('whyCard')].forEach(el => {
+    el.addEventListener('mouseenter', () => { wPaused = true; tabsBox.classList.add('paused'); clearTimeout(wTimer); });
+    el.addEventListener('mouseleave', () => { wPaused = false; tabsBox.classList.remove('paused'); setWhy(wi); });
+  });
+  schedule();
+
+  /* ---------- Dashboard ---------- */
+  const periods = {
+    live:  { prod: [4.42, 'kW'], cons: [2.16, 'kW'], grid: 86, bal: [28.6, 16.8, 8.7, 0.9], eff: 94.8, lbl: 'Today' },
+    day:   { prod: [28.6, 'kWh'], cons: [16.8, 'kWh'], grid: 88, bal: [28.6, 16.8, 8.7, 0.9], eff: 94.8, lbl: 'Today' },
+    week:  { prod: [184, 'kWh'], cons: [121, 'kWh'], grid: 84, bal: [184, 121, 52, 7.4], eff: 93.6, lbl: 'This week' },
+    month: { prod: [762, 'kWh'], cons: [508, 'kWh'], grid: 82, bal: [762, 508, 214, 31], eff: 92.9, lbl: 'This month' },
+    year:  { prod: [8.4, 'MWh'], cons: [6.1, 'MWh'], grid: 80, bal: [8.4, 6.1, 2.6, 0.4], eff: 92.1, lbl: 'This year' },
+  };
+  let period = 'live';
+  const fmt = v => (v >= 100 ? Math.round(v) : v.toFixed(v < 10 ? 2 : 1));
+  function renderPeriod() {
+    const p = periods[period];
+    $('kProd').innerHTML = `${fmt(p.prod[0])}<em>${p.prod[1]}</em>`;
+    $('kCons').innerHTML = `${fmt(p.cons[0])}<em>${p.cons[1]}</em>`;
+    $('kGrid').innerHTML = `${p.grid}<em>%</em>`;
+    $('kProdB').style.width = '78%';
+    $('kConsB').style.width = Math.round(p.cons[0] / p.prod[0] * 78) + '%';
+    $('kGridB').style.width = p.grid + '%';
+    $('balLbl').textContent = p.lbl;
+    $('balTotal').textContent = p.bal[0];
+    const names = ['Production', 'Consumption', 'Exported', 'Grid Imported'], unit = period === 'year' ? 'MWh' : 'kWh';
+    $('hbars').innerHTML = p.bal.map((v, i) => `<div class="hb"><div><span>${names[i]}</span><b>${v} ${unit}</b></div><div class="tr"><i data-w="${Math.max(3, v / p.bal[0] * 100)}"></i></div></div>`).join('');
+    requestAnimationFrame(() => $$('#hbars i').forEach(i => i.style.width = i.dataset.w + '%'));
+    $('balRing').style.setProperty('--v', Math.round(p.bal[1] / p.bal[0] * 100));
+    $('effVal').textContent = p.eff + '%';
+    drawDots(p.eff);
+    drawEnergy();
+  }
+  $$('#period button').forEach(b => b.onclick = () => {
+    $$('#period button').forEach(x => x.classList.toggle('on', x === b));
+    period = b.dataset.p; renderPeriod();
+  });
+
+  const axis = {
+    live: ['06:00', '09:00', '12:00', '15:00', '18:00', '21:00'],
+    day: ['06:00', '09:00', '12:00', '15:00', '18:00', '21:00'],
+    week: ['Mon', 'Tue', 'Wed', 'Thu', 'Fri', 'Sat', 'Sun'],
+    month: ['1', '5', '10', '15', '20', '25', '30'],
+    year: ['Jan', 'Mar', 'May', 'Jul', 'Sep', 'Nov'],
+  };
+  function dotLabel(i) {
+    if (period === 'week') return axis.week[Math.floor(i / 24 * 7)];
+    if (period === 'month') return 'Day ' + (1 + Math.round(i / 23 * 29));
+    if (period === 'year') return ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec'][Math.floor(i / 2)];
+    const m = 360 + Math.round(i / 23 * 900); return String(Math.floor(m / 60)).padStart(2, '0') + ':' + String(m % 60).padStart(2, '0');
+  }
+  function drawDots(eff) {
+    $('effLbl').innerHTML = axis[period].map(t => `<span>${t}</span>`).join('');
+    const rows = 7, seed = eff * 13;
+    $('dots').innerHTML = Array.from({ length: 24 }, (_, i) => {
+      const sun = period === 'week' || period === 'month' ? .72 + .2 * Math.sin(i * 1.3) : period === 'year' ? .45 + .5 * Math.max(0, Math.sin((i - 3) / 20 * Math.PI)) : Math.max(0, Math.sin((i - 1) / 22 * Math.PI));
+      const v = sun * (0.78 + ((Math.sin(seed + i * 2.3) + 1) / 2) * 0.22);
+      const n = Math.round(v * rows);
+      const lab = dotLabel(i), val = (v * periods[period].bal[0] / 15).toFixed(period === 'year' ? 2 : 1);
+      return `<div class="c" title="${lab}: ${val} ${period === 'year' ? 'MWh' : 'kWh'}">` + Array.from({ length: rows }, (_, r) => { const fb = rows - r; return `<i class="${fb <= n ? (fb === n ? 'h' : 'f') : ''}"></i>`; }).join('') + '</div>';
+    }).join('');
+  }
+
+  // Views
+  const viewMeta = {
+    overview: ['Solar Energy Management', 'Here is how your home is doing right now.'],
+    energy: ['Energy Flow', 'What you made next to what you used.'],
+    panels: ['Panel Health', 'How every panel on your roof is doing.'],
+    battery: ['Battery Storage', 'How much sunshine you have saved up.'],
+    analysis: ['Energy Analysis', 'Your last seven days, side by side.'],
+    reports: ['Reports', 'Your monthly summaries, ready to download.'],
+  };
+  function showView(v) {
+    $$('#appTabs button').forEach(b => { const on = b.dataset.view === v; b.classList.toggle('on', on); b.setAttribute('aria-selected', on); });
+    $$('.view').forEach(el => el.classList.toggle('on', el.dataset.v === v));
+    $$('#sSide button').forEach(b => b.classList.toggle('on', b.dataset.view === v));
+    $('viewTitle').textContent = viewMeta[v][0]; $('viewSub').textContent = viewMeta[v][1];
+  }
+  $$('#appTabs button, #sSide button, .s-tools [data-view]').forEach(b => b.onclick = () => showView(b.dataset.view));
+  const slot = $('slot'), scr = $('scr');
+  const fitScreen = () => scr.style.setProperty('--k', slot.clientWidth / 900);
+  new ResizeObserver(fitScreen).observe(slot); fitScreen();
+
+  /* scroll-driven fold / unfold */
+  const device = $('device'), fold = $('fold'), fL = $('fClipL'), fR = $('fClipR');
+  const snap = () => {
+    [fL, fR].forEach(c => {
+      const n = scr.cloneNode(true);
+      n.removeAttribute('id'); n.removeAttribute('style');
+      n.querySelectorAll('[id]').forEach(e => e.removeAttribute('id'));
+      c.replaceChildren(n);
+    });
+  };
+  const geo = () => {
+    const W = slot.offsetWidth, H = slot.offsetHeight;
+    const s = device.style;
+    s.setProperty('--x', slot.offsetLeft + 'px'); s.setProperty('--y', slot.offsetTop + 'px');
+    s.setProperty('--W', W + 'px'); s.setProperty('--H', H + 'px');
+    s.setProperty('--bz', Math.max(5, W * .022) + 'px'); s.setProperty('--k', W / 900);
+  };
+  const clock = () => {
+    const d = new Date();
+    $('fTime').textContent = d.toLocaleTimeString('en-US', { hour: 'numeric', minute: '2-digit', hour12: true }).replace(/\s?[AP]M/, '');
+    $('fDate').textContent = d.toLocaleDateString('en-GB', { weekday: 'long', day: 'numeric', month: 'long' });
+  };
+  let lastP = -1, foldTick = 0, lastSnap = 0;
+  const foldFrame = () => {
+    foldTick = 0;
+    const r = device.getBoundingClientRect(), vh = innerHeight;
+    const dist = Math.abs(r.top + r.height / 2 - vh / 2) / vh;
+    let p = reduced ? 1 : 1 - Math.min(1, Math.max(0, (dist - .22) / .45));
+    p = p * p * (3 - 2 * p);
+    if (Math.abs(p - lastP) < .001) return;
+    if (p < .999 && performance.now() - lastSnap > 700) { lastSnap = performance.now(); snap(); }
+    if (lastP >= .999 && p < .999) { $('fKw').textContent = (($('ctaKw') || {}).textContent || '4.8') .replace(/[^\d.]/g, '') + ' kW'; clock(); }
+    lastP = p;
+    const o = p > .985 ? 1 : Math.min(1, Math.max(0, (p - .9) / .085));
+    const s = device.style;
+    s.setProperty('--p', p.toFixed(4)); s.setProperty('--o', o.toFixed(3));
+    s.setProperty('--sh', (Math.sin((1 - p) * Math.PI) * .9).toFixed(3));
+    slot.style.pointerEvents = o > .5 ? '' : 'none';
+    fold.style.visibility = o === 1 ? 'hidden' : '';
+  };
+  const foldReq = () => { if (!foldTick) foldTick = requestAnimationFrame(foldFrame); };
+  new ResizeObserver(() => { geo(); lastP = -1; foldReq(); }).observe(device);
+  geo(); snap(); clock(); foldFrame();
+  addEventListener('scroll', foldReq, { passive: true });
+  if (lenis) lenis.on('scroll', foldReq);
+  addEventListener('resize', foldReq);
+  $('appSearch').addEventListener('keydown', e => {
+    if (e.key !== 'Enter') return;
+    const q = e.target.value.trim().toLowerCase(); if (!q) return;
+    const hit = Object.keys(viewMeta).find(k => k.includes(q) || viewMeta[k][0].toLowerCase().includes(q) || viewMeta[k][1].toLowerCase().includes(q));
+    if (hit) { showView(hit); toast(`Showing ${viewMeta[hit][0]}`); } else toast(`No results for "${e.target.value}"`);
+  });
+  $('bell').onclick = e => { e.stopPropagation(); $('notes').classList.toggle('open'); $('bell').querySelector('.badge').style.display = 'none'; };
+  document.addEventListener('click', e => { if (!e.target.closest('#notes')) $('notes').classList.remove('open'); });
+
+  $$('#scr .card[data-view]').forEach(c => {
+    c.onclick = () => showView(c.dataset.view);
+    c.onkeydown = e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showView(c.dataset.view); } };
+  });
+  $('sysTag').onclick = () => toast('All 24 panels, the inverter and the battery are online');
+  const wxDays = [['18°C', 'Clear Sky', '5.5 kWh/m²', '8%', '5.5 m/s', 6, '20°C', 'i-sun'], ['17°C', 'Mostly Sunny', '4.9 kWh/m²', '24%', '6.2 m/s', 5, '19°C', 'i-sun'], ['19°C', 'Clear Sky', '5.8 kWh/m²', '5%', '4.1 m/s', 6, '21°C', 'i-sun']];
+  const wxDay = i => new Date(Date.now() + i * 864e5).toLocaleDateString('en-GB', { weekday: 'long' });
+  $('fcRow').innerHTML = wxDays.map((d, i) => `<button class="${i ? '' : 'on'}" data-i="${i}"><svg class="ico"><use href="#${d[7]}"/></svg>${i ? wxDay(i).slice(0, 3) : 'Today'}<b>${d[6]}</b></button>`).join('');
+  $$('#fcRow button').forEach(b => b.onclick = () => {
+    const i = +b.dataset.i, d = wxDays[i];
+    $$('#fcRow button').forEach(x => x.classList.toggle('on', x === b));
+    $('wxH').textContent = (i ? wxDay(i) : 'Today') + "'s Conditions"; $('wxT').textContent = d[0]; $('wxS').textContent = d[1];
+    $('wxL').innerHTML = [['Irradiance', d[2]], ['Cloud cover', d[3]], ['Wind speed', d[4]], ['UV Index', d[5]]].map(([k, v]) => `<li>${k} <b>${v}</b></li>`).join('');
+  });
+
+  // Energy chart (hourly)
+  const hours = Array.from({ length: 25 }, (_, h) => h);
+  const prodH = hours.map(h => +(Math.max(0, Math.sin((h - 6) / 13 * Math.PI)) * 4.6).toFixed(2));
+  const consH = hours.map(h => +(0.5 + 0.5 * Math.exp(-((h - 8) ** 2) / 4) + 1.4 * Math.exp(-((h - 19) ** 2) / 5) + 0.3).toFixed(2));
+  function linePath(arr, W, H, pad, max) {
+    return arr.map((v, i) => `${i ? 'L' : 'M'}${(pad + i / (arr.length - 1) * (W - pad * 2)).toFixed(1)},${(H - 24 - v / max * (H - 44)).toFixed(1)}`).join(' ');
+  }
+  function energySet() {
+    if (period === 'week') return { t: 'this week', u: 'kWh', p: week.map(d => d[1]), c: week.map(d => d[2]), l: week.map(d => d[0]), n: i => week[i][0] };
+    if (period === 'month') { const r = Array.from({ length: 30 }, (_, i) => i); return { t: 'this month', u: 'kWh', p: r.map(i => 25 + 5 * Math.sin(i * 1.1) + 3 * Math.sin(i * 2.7)), c: r.map(i => 17 + 2.5 * Math.sin(i * .9 + 1)), l: ['1', '8', '15', '22', '30'], n: i => 'Day ' + (i + 1) }; }
+    if (period === 'year') { const m = ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Sep', 'Oct', 'Nov', 'Dec']; return { t: 'this year', u: 'kWh', p: [421, 498, 645, 742, 848, 905, 930, 912, 866, 801, 742, 462], c: [612, 560, 520, 470, 455, 490, 540, 530, 452, 476, 498, 590], l: ['Jan', 'Apr', 'Jul', 'Oct', 'Dec'], n: i => m[i] }; }
+    return { t: 'today', u: 'kW', p: prodH, c: consH, l: ['00:00', '06:00', '12:00', '18:00', '24:00'], n: i => String(i).padStart(2, '0') + ':00' };
+  }
+  function drawEnergy() {
+    const W = 520, H = 344, pad = 14, d = energySet(), max = Math.max(...d.p, ...d.c) * 1.1;
+    const p = linePath(d.p, W, H, pad, max), c = linePath(d.c, W, H, pad, max);
+    const grid = [1, 2, 3, 4].map(g => { const y = H - 24 - g / 4.4 * (H - 44); return `<line x1="${pad}" x2="${W - pad}" y1="${y}" y2="${y}" stroke="#eee8de"/>`; }).join('');
+    const xl = d.l.map((t, i) => `<text x="${pad + i / (d.l.length - 1) * (W - pad * 2)}" y="${H - 6}" text-anchor="${i === 0 ? 'start' : i === d.l.length - 1 ? 'end' : 'middle'}">${t}</text>`).join('');
+    $('energyChart').innerHTML = `<defs><linearGradient id="gP" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f0620d" stop-opacity=".35"/><stop offset="1" stop-color="#f0620d" stop-opacity="0"/></linearGradient></defs>
+      ${grid}<path d="${p} L${W - pad},${H - 24} L${pad},${H - 24} Z" fill="url(#gP)"/><path d="${p}" fill="none" stroke="#f0620d" stroke-width="2.4"/>
+      <path d="${c}" fill="none" stroke="#2b2b2b" stroke-width="1.8" stroke-dasharray="4 4"/>${xl}<line class="cur" y1="16" y2="${H - 24}" stroke="#b9b3a6" visibility="hidden"/>`;
+    $('enTitle').textContent = 'Production vs consumption · ' + d.t;
+  }
+  $('energyChart').addEventListener('pointermove', e => {
+    const b = $('energyChart').getBoundingClientRect(), d = energySet(), n = d.p.length - 1;
+    const i = Math.max(0, Math.min(n, Math.round(((e.clientX - b.left) / b.width * 520 - 14) / 492 * n)));
+    const cur = $('energyChart').querySelector('.cur'), x = 14 + i / n * 492;
+    cur.setAttribute('x1', x); cur.setAttribute('x2', x); cur.setAttribute('visibility', 'visible');
+    const f = v => v.toFixed(d.u === 'kW' ? 2 : 0);
+    $('enTitle').textContent = `${d.n(i)}: ${f(d.p[i])} ${d.u} made, ${f(d.c[i])} ${d.u} used`;
+  });
+  $('energyChart').addEventListener('pointerleave', drawEnergy);
+  // Weekly bar chart
+  const week = [['Mon', 38, 24], ['Tue', 41, 22], ['Wed', 29, 25], ['Thu', 44, 21], ['Fri', 46, 26], ['Sat', 35, 31], ['Sun', 42.8, 28]];
+  function drawWeek() {
+    const W = 520, H = 344, base = H - 26, max = 50, bw = 22, step = (W - 40) / week.length;
+    $('weekChart').innerHTML = week.map(([d, p, u], i) => {
+      const x = 30 + i * step, hp = p / max * (H - 50), hu = u / max * (H - 50);
+      return `<rect x="${x}" y="${base - hp}" width="${bw}" height="${hp}" rx="5" fill="#f0620d"><title>${d}: ${p} kWh produced</title></rect>
+              <rect x="${x + bw + 4}" y="${base - hu}" width="${bw}" height="${hu}" rx="5" fill="#d8d2c6"><title>${d}: ${u} kWh used</title></rect>
+              <text x="${x + 8}" y="${H - 8}">${d}</text>`;
+    }).join('');
+  }
+  // Panels grid
+  const pvVals = Array.from({ length: 24 }, (_, i) => i === 21 ? 168 : 182 + Math.round(Math.sin(i * 1.7) * 9));
+  $('pvGrid').innerHTML = pvVals.map((v, i) => `<button class="pv${v < 175 ? ' warn' : ''}" data-v="${v}W" data-i="${i}" aria-label="Panel ${String.fromCharCode(65 + Math.floor(i / 6))}${i % 6 + 1}: ${v} watts"></button>`).join('');
+  $$('#pvGrid .pv').forEach(b => b.onclick = () => {
+    const i = +b.dataset.i, id = String.fromCharCode(65 + Math.floor(i / 6)) + (i % 6 + 1), v = pvVals[i];
+    $('pvInfo').textContent = v < 175 ? `Panel ${id}: ${v} W. That is 12% below average, so a clean is recommended.` : `Panel ${id}: ${v} W. Performing normally.`;
+  });
+  // Reports
+  const reports = [['November 2026', 742, 498], ['October 2026', 801, 476], ['September 2026', 866, 452], ['August 2026', 912, 530]];
+  $('repList').innerHTML = reports.map(([m, p, u], i) => `<li><div><b style="font-weight:500">${m}</b><span>${p} kWh produced · ${u} kWh used</span></div><button data-r="${i}">Download CSV</button></li>`).join('');
+  $$('#repList button').forEach(b => b.onclick = () => {
+    const [m, p, u] = reports[+b.dataset.r];
+    const rows = [['Month', 'Produced (kWh)', 'Used (kWh)', 'Exported (kWh)', 'Self-consumption (%)'], [m, p, u, p - u, Math.round(u / p * 100)]];
+    const blob = new Blob([rows.map(r => r.join(',')).join('\n')], { type: 'text/csv' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = `solaris-report-${m.toLowerCase().replace(/\s+/g, '-')}.csv`;
+    document.body.appendChild(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+    toast(`Downloaded ${m} report`);
+  });
+
+  let dashStarted = false, battLevel = 82;
+  function startDashboard() {
+    if (dashStarted) return; dashStarted = true;
+    renderPeriod(); drawEnergy(); drawWeek();
+    $$('.dev .bar-mini i').forEach(i => i.style.width = i.dataset.w + '%');
+    setInterval(() => {
+      if (period === 'live') {
+        const pr = 4.25 + Math.random() * .4, co = 2.0 + Math.random() * .35;
+        periods.live.prod[0] = pr; periods.live.cons[0] = co;
+        $('kProd').innerHTML = `${pr.toFixed(2)}<em>kW</em>`;
+        $('kCons').innerHTML = `${co.toFixed(2)}<em>kW</em>`;
+      }
+      battLevel = battLevel >= 100 ? 100 : +(battLevel + 0.2).toFixed(1);
+      const pct = Math.round(battLevel);
+      $('battRing').style.setProperty('--v', pct); $('battPct').textContent = pct + '%';
+      $('battState').textContent = pct >= 100 ? 'Full' : 'Charging';
+      $('battBackup').textContent = Math.round(pct * 0.35) + ' hrs';
+    }, 2500);
+  }
+  drawDots(94.8);
+
+  // Feature cards jump to the matching dashboard view
+  $$('.f-card').forEach(c => c.onclick = () => {
+    showView(c.dataset.view);
+    goTo($('platform'));
+  });
+
+  /* ---------- Testimonials ---------- */
+  const reviews = [
+    { q: `I used to dread opening the electricity bill. Now I can see what the roof made, what we used and what's left in the battery.`, n: 'Alex Morgan', r: 'Solar Homeowner', y: '2020', img: '1507003211169-0a1dd7228f2d' },
+    { q: `We cook, do the laundry and watch TV on sunshine we saved that afternoon. I still can't quite get over it.`, n: 'Emma Lindqvist', r: 'Solar + Storage Owner', y: '2022', img: '1494790108377-be9c29b29330' },
+    { q: `My inverter was playing up and I had no idea. The app told me before I'd lost a day of power.`, n: 'Daniel Okafor', r: 'Homeowner, 9.6 kW System', y: '2023', img: '1500648767791-00dcc994a43e' },
+    { q: `The monthly report takes me two minutes to read. It's the only bit of paperwork I look forward to.`, n: 'Sofia Martinez', r: 'Solar Homeowner', y: '2024', img: '1438761681033-6461ffad8d80' },
+    { q: `We put off going solar for years because it felt complicated. It wasn't. We should have done it sooner.`, n: 'Marcus Bell', r: 'Homeowner, Solar + EV', y: '2024', img: '1531427186611-ecfd6d936c79' },
+    { q: `I check it every morning with my coffee. Watching the numbers climb when the sun comes out never gets old.`, n: 'Nora Fitzgerald', r: 'First-time Solar Owner', y: '2024', img: '1580489944761-15a19d654956' },
+    { q: `I'm a retired engineer, so I wanted real numbers. I get them panel by panel, and I can download the lot.`, n: 'James Whitaker', r: 'Homeowner, 11.2 kW System', y: '2023', img: '1560250097-0b93528c311a' },
+    { q: `We run the big ovens when the forecast says sun. It's a small change that our bakery really notices.`, n: 'Helen Carter', r: 'Bakery Owner', y: '2025', img: '1573496359142-b8d87734a5a2' },
+    { q: `I've had panels for years, and this is the first time I've understood where all that power actually goes.`, n: 'Robert Hayes', r: 'Solar Homeowner', y: '2019', img: '1472099645785-5658abf4ff4e' },
+    { q: `A storm took out the whole street. We only found out when the neighbours knocked to ask why our lights were on.`, n: 'Rachel Moore', r: 'Solar + Storage Owner', y: '2025', img: '1544005313-94ddf0286df2' },
+  ];
+  reviews.forEach(r => { const i = new Image(); i.src = U(r.img, 480, 480); });
+  let ri = 0, rTimer;
+  function showReview(i) {
+    ri = (i + reviews.length) % reviews.length;
+    const r = reviews[ri], els = [$('tQuote'), $('tPhoto')];
+    els.forEach(e => e.classList.add('fade-out'));
+    setTimeout(() => {
+      if (reduced) $('tQuote').textContent = r.q; else $('tQuote').innerHTML = r.q.split(' ').map((w, k) => `<span class="qw" style="--i:${k}">${w}</span>`).join(' '); $('tName').textContent = r.n; $('tRole').textContent = r.r;
+      $('tYear').textContent = r.y; $('tPhoto').src = U(r.img, 480, 480);
+      els.forEach(e => e.classList.remove('fade-out'));
+    }, 300);
+    clearInterval(rTimer); rTimer = setInterval(() => showReview(ri + 1), 3500);
+  }
+  rTimer = setInterval(() => showReview(ri + 1), 3500);
+
+  /* ---------- Modal (Get started, Login, details) ---------- */
+  const modal = $('modal'), mBody = $('mBody');
+  let lastFocus;
+  function openModal(html) {
+    lastFocus = document.activeElement;
+    mBody.innerHTML = html; modal.classList.add('open'); document.body.style.overflow = 'hidden'; lockScroll(true);
+    setTimeout(() => (mBody.querySelector('input,select,button') || $('sheet')).focus(), 50);
+  }
+  function closeModal() { modal.classList.remove('open'); document.body.style.overflow = ''; lockScroll(false); lastFocus && lastFocus.focus({ preventScroll: true }); }
+  modal.addEventListener('click', e => { if (e.target === modal || e.target.closest('[data-close]')) closeModal(); });
+  document.addEventListener('keydown', e => { if (e.key === 'Escape') { closeModal(); menu(false); $('notes').classList.remove('open'); } });
+
+  const startForm = () => `
+    <span class="eyebrow" style="margin-bottom:.4rem">Free consultation</span>
+    <h3 id="mTitle">Let's plan your solar</h3>
+    <p>A few quick questions, then we'll work out what solar could do for your home.</p>
+    <form class="form" id="leadForm" novalidate>
+      <div class="row2">
+        <div class="field"><label for="fName">Full name</label><input id="fName" name="name" autocomplete="name" required /><div class="msg"></div></div>
+        <div class="field"><label for="fPhone">Phone</label><input id="fPhone" name="phone" type="tel" autocomplete="tel" required /><div class="msg"></div></div>
+      </div>
+      <div class="field"><label for="fEmail">Email</label><input id="fEmail" name="email" type="email" autocomplete="email" required /><div class="msg"></div></div>
+      <div class="row2">
+        <div class="field"><label for="fBill">Monthly electricity bill</label><select id="fBill" name="bill" required><option value="">Select</option><option>Under $100</option><option>$100 – $200</option><option>$200 – $350</option><option>Over $350</option></select><div class="msg"></div></div>
+        <div class="field"><label for="fType">Interested in</label><select id="fType" name="type"><option>Solar + Battery</option><option>Solar panels only</option><option>Battery only</option><option>Monitoring app</option></select></div>
+      </div>
+      <button class="btn btn-o" type="submit">Send me my free plan</button>
+    </form>`;
+  const loginForm = () => `
+    <span class="eyebrow" style="margin-bottom:.4rem">Customer portal</span>
+    <h3 id="mTitle">Welcome back</h3>
+    <p>Pop in your email and we'll send you a link to sign in. No password needed.</p>
+    <form class="form" id="loginForm" novalidate>
+      <div class="field"><label for="lEmail">Email</label><input id="lEmail" name="email" type="email" autocomplete="email" required /><div class="msg"></div></div>
+      <button class="btn btn-o" type="submit">Send sign-in link</button>
+    </form>`;
+  const done = (title, text) => `<div class="done"><div class="ok"><svg class="ico"><use href="#i-check"/></svg></div><h3 id="mTitle">${title}</h3><p>${text}</p><button class="btn btn-o" data-close>Done</button></div>`;
+
+  const emailOk = v => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v);
+  function validate(form) {
+    let ok = true;
+    $$('[required]', form).forEach(el => {
+      const f = el.closest('.field'), m = f.querySelector('.msg'); let err = '';
+      if (!el.value.trim()) err = 'Please fill this in.';
+      else if (el.type === 'email' && !emailOk(el.value.trim())) err = 'That email does not look quite right.';
+      else if (el.type === 'tel' && el.value.replace(/\D/g, '').length < 7) err = 'That phone number looks too short.';
+      f.classList.toggle('err', !!err); m.textContent = err; if (err) ok = false;
+    });
+    if (!ok) form.querySelector('.err input, .err select').focus();
+    return ok;
+  }
+  mBody.addEventListener('submit', e => {
+    e.preventDefault();
+    const f = e.target; if (!validate(f)) return;
+    const data = Object.fromEntries(new FormData(f));
+    const btn = f.querySelector('button[type=submit]'); btn.disabled = true; btn.textContent = 'Sending…';
+    setTimeout(() => {
+      if (f.id === 'leadForm') {
+        const leads = JSON.parse(localStorage.getItem('solaris-leads') || '[]'); leads.push({ ...data, at: new Date().toISOString() });
+        localStorage.setItem('solaris-leads', JSON.stringify(leads));
+        mBody.innerHTML = done(`Thanks, ${data.name.split(' ')[0]}!`, `We've got your details. We'll send your solar plan to ${data.email}.`);
+      } else {
+        mBody.innerHTML = done('Check your inbox', `If ${data.email} is linked to a Solaris system, a sign-in link is on its way.`);
+      }
+    }, 700);
+  });
+  mBody.addEventListener('input', e => { const f = e.target.closest('.field'); if (f) { f.classList.remove('err'); f.querySelector('.msg').textContent = ''; } });
+
+  document.addEventListener('click', e => {
+    const b = e.target.closest('[data-open]'); if (!b) return;
+    e.preventDefault(); openModal(b.dataset.open === 'login' ? loginForm() : startForm());
+  });
+
+  // Solutions cards: arrows open details, the estimate card opens the plan form
+  const sol = {
+    panels: ['Solar Panels', '1558449028-b53a39d100fc', 'High-efficiency monocrystalline panels sized for your roof and the way you use energy.', ['Up to 22.8% module efficiency', '25-year performance warranty', 'Panel-level monitoring in the app']],
+    battery: ['Battery Storage', '1619641805634-b867f535071c', 'Store daytime sunshine for the evening and keep the lights on during outages.', ['13.5 kWh usable capacity per unit', 'Automatic backup in under a second', 'Smart charging around your tariff']],
+    controls: ['Smart Controls', '1545259741-2ea3ebf61fa3', 'Automate when appliances, EV chargers and batteries draw power.', ['Run heavy loads on surplus solar', 'EV charging from sunshine first', 'Schedules, scenes and voice control']],
+  };
+  $$('[data-sol]').forEach(b => b.onclick = () => {
+    const [t, img, d, pts] = sol[b.dataset.sol];
+    openModal(`<div class="media"><img src="${U(img, 960, 480)}" alt="" /></div><h3 id="mTitle">${t}</h3><p>${d}</p>
+      <ul class="pts">${pts.map(p => `<li><svg class="ico"><use href="#i-check"/></svg>${p}</li>`).join('')}</ul>
+      <button class="btn btn-o" data-open="start" style="width:100%">Get a quote for ${t}</button>`);
+  });
+  const solEst = $('solEst');
+  solEst.onclick = () => openModal(startForm());
+  solEst.addEventListener('keydown', e => { if (e.key === 'Enter') openModal(startForm()); });
+
+  /* ---------- CTA phone: live output ---------- */
+  setInterval(() => { $('ctaKw').textContent = (4.25 + Math.random() * .4).toFixed(2) + ' kW'; }, 2500);
+
+  /* ---------- Newsletter ---------- */
+  $('newsForm').addEventListener('submit', e => {
+    e.preventDefault();
+    const v = $('newsEmail').value.trim(), m = $('newsMsg');
+    if (!emailOk(v)) { m.style.color = '#ff9a85'; m.textContent = 'Please enter a valid email address.'; return; }
+    m.style.color = ''; m.textContent = 'Subscribed! Watch your inbox for solar tips.'; e.target.reset();
+  });
+})();
+</script>
+</body>
+</html>
